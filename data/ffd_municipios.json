@@ -1,0 +1,5021 @@
+{
+ "note": "Fundo de Financiamento da Descentralização per municipality, euros. Extracted by scripts/extract_ffd.py; every row checked (parts = total).",
+ "source": {
+  "2026": {
+   "doc": "oe2026",
+   "art": 110,
+   "page": 140
+  },
+  "2027": {
+   "doc": "oe2027",
+   "art": 89,
+   "page": 179
+  }
+ },
+ "municipios": [
+  {
+   "key": "abrantes",
+   "name": "Abrantes",
+   "y2026": {
+    "saude": 887084,
+    "educacao": 3682610,
+    "cultura": 0,
+    "acao_social": 316615,
+    "total": 4886309
+   },
+   "y2027": {
+    "saude": 909787,
+    "educacao": 3814840,
+    "cultura": 0,
+    "acao_social": 324071,
+    "total": 5048698
+   }
+  },
+  {
+   "key": "agueda",
+   "name": "Águeda",
+   "y2026": {
+    "saude": 695777,
+    "educacao": 6139939,
+    "cultura": 0,
+    "acao_social": 537048,
+    "total": 7372764
+   },
+   "y2027": {
+    "saude": 713685,
+    "educacao": 6323613,
+    "cultura": 0,
+    "acao_social": 549574,
+    "total": 7586872
+   }
+  },
+  {
+   "key": "aguiar da beira",
+   "name": "Aguiar da Beira",
+   "y2026": {
+    "saude": 225792,
+    "educacao": 921626,
+    "cultura": 0,
+    "acao_social": 164592,
+    "total": 1312010
+   },
+   "y2027": {
+    "saude": 231931,
+    "educacao": 946469,
+    "cultura": 0,
+    "acao_social": 168551,
+    "total": 1346951
+   }
+  },
+  {
+   "key": "alandroal",
+   "name": "Alandroal",
+   "y2026": {
+    "saude": 274431,
+    "educacao": 1002841,
+    "cultura": 0,
+    "acao_social": 120281,
+    "total": 1397553
+   },
+   "y2027": {
+    "saude": 281929,
+    "educacao": 1026506,
+    "cultura": 0,
+    "acao_social": 123221,
+    "total": 1431656
+   }
+  },
+  {
+   "key": "albergaria-a-velha",
+   "name": "Albergaria-a-Velha",
+   "y2026": {
+    "saude": 413895,
+    "educacao": 2741281,
+    "cultura": 0,
+    "acao_social": 240353,
+    "total": 3395529
+   },
+   "y2027": {
+    "saude": 424479,
+    "educacao": 2843560,
+    "cultura": 0,
+    "acao_social": 246055,
+    "total": 3514094
+   }
+  },
+  {
+   "key": "albufeira",
+   "name": "Albufeira",
+   "y2026": {
+    "saude": 545650,
+    "educacao": 8445980,
+    "cultura": 0,
+    "acao_social": 254372,
+    "total": 9246002
+   },
+   "y2027": {
+    "saude": 560365,
+    "educacao": 8681368,
+    "cultura": 0,
+    "acao_social": 260396,
+    "total": 9502129
+   }
+  },
+  {
+   "key": "alcacer do sal",
+   "name": "Alcácer do Sal",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1794944,
+    "cultura": 0,
+    "acao_social": 291934,
+    "total": 2086878
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1837733,
+    "cultura": 0,
+    "acao_social": 299071,
+    "total": 2136804
+   }
+  },
+  {
+   "key": "alcanena",
+   "name": "Alcanena",
+   "y2026": {
+    "saude": 339297,
+    "educacao": 1813744,
+    "cultura": 0,
+    "acao_social": 130601,
+    "total": 2283642
+   },
+   "y2027": {
+    "saude": 347990,
+    "educacao": 1890445,
+    "cultura": 0,
+    "acao_social": 133778,
+    "total": 2372213
+   }
+  },
+  {
+   "key": "alcobaca",
+   "name": "Alcobaça",
+   "y2026": {
+    "saude": 540683,
+    "educacao": 5781871,
+    "cultura": 0,
+    "acao_social": 458978,
+    "total": 6781532
+   },
+   "y2027": {
+    "saude": 820874,
+    "educacao": 5935629,
+    "cultura": 0,
+    "acao_social": 470557,
+    "total": 7227060
+   }
+  },
+  {
+   "key": "alcochete",
+   "name": "Alcochete",
+   "y2026": {
+    "saude": 353295,
+    "educacao": 2120379,
+    "cultura": 0,
+    "acao_social": 265390,
+    "total": 2739064
+   },
+   "y2027": {
+    "saude": 362369,
+    "educacao": 2173434,
+    "cultura": 0,
+    "acao_social": 271667,
+    "total": 2807470
+   }
+  },
+  {
+   "key": "alcoutim",
+   "name": "Alcoutim",
+   "y2026": {
+    "saude": 162581,
+    "educacao": 885868,
+    "cultura": 0,
+    "acao_social": 48673,
+    "total": 1097122
+   },
+   "y2027": {
+    "saude": 167037,
+    "educacao": 909601,
+    "cultura": 0,
+    "acao_social": 49966,
+    "total": 1126604
+   }
+  },
+  {
+   "key": "alenquer",
+   "name": "Alenquer",
+   "y2026": {
+    "saude": 730647,
+    "educacao": 5120513,
+    "cultura": 0,
+    "acao_social": 297198,
+    "total": 6148358
+   },
+   "y2027": {
+    "saude": 748883,
+    "educacao": 5250336,
+    "cultura": 0,
+    "acao_social": 304207,
+    "total": 6303426
+   }
+  },
+  {
+   "key": "alfandega da fe",
+   "name": "Alfândega da Fé",
+   "y2026": {
+    "saude": 0,
+    "educacao": 704649,
+    "cultura": 0,
+    "acao_social": 73260,
+    "total": 777909
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 723381,
+    "cultura": 0,
+    "acao_social": 75118,
+    "total": 798499
+   }
+  },
+  {
+   "key": "alijo",
+   "name": "Alijó",
+   "y2026": {
+    "saude": 555048,
+    "educacao": 1586097,
+    "cultura": 0,
+    "acao_social": 162004,
+    "total": 2303149
+   },
+   "y2027": {
+    "saude": 570094,
+    "educacao": 1628732,
+    "cultura": 0,
+    "acao_social": 165904,
+    "total": 2364730
+   }
+  },
+  {
+   "key": "aljezur",
+   "name": "Aljezur",
+   "y2026": {
+    "saude": 194267,
+    "educacao": 922019,
+    "cultura": 0,
+    "acao_social": 71628,
+    "total": 1187914
+   },
+   "y2027": {
+    "saude": 199573,
+    "educacao": 928313,
+    "cultura": 0,
+    "acao_social": 73450,
+    "total": 1201336
+   }
+  },
+  {
+   "key": "aljustrel",
+   "name": "Aljustrel",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1376986,
+    "cultura": 0,
+    "acao_social": 188446,
+    "total": 1565432
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1417246,
+    "cultura": 0,
+    "acao_social": 193057,
+    "total": 1610303
+   }
+  },
+  {
+   "key": "almada",
+   "name": "Almada",
+   "y2026": {
+    "saude": 2760094,
+    "educacao": 20093772,
+    "cultura": 0,
+    "acao_social": 2032220,
+    "total": 24886086
+   },
+   "y2027": {
+    "saude": 2827975,
+    "educacao": 20889921,
+    "cultura": 0,
+    "acao_social": 2079396,
+    "total": 25797292
+   }
+  },
+  {
+   "key": "almeida",
+   "name": "Almeida",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1200747,
+    "cultura": 16777,
+    "acao_social": 192560,
+    "total": 1410084
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1233181,
+    "cultura": 17279,
+    "acao_social": 197163,
+    "total": 1447623
+   }
+  },
+  {
+   "key": "almeirim",
+   "name": "Almeirim",
+   "y2026": {
+    "saude": 469644,
+    "educacao": 3967260,
+    "cultura": 0,
+    "acao_social": 202764,
+    "total": 4639668
+   },
+   "y2027": {
+    "saude": 482052,
+    "educacao": 4108698,
+    "cultura": 0,
+    "acao_social": 207650,
+    "total": 4798400
+   }
+  },
+  {
+   "key": "almodovar",
+   "name": "Almodôvar",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1030793,
+    "cultura": 0,
+    "acao_social": 260882,
+    "total": 1291675
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1058279,
+    "cultura": 0,
+    "acao_social": 267289,
+    "total": 1325568
+   }
+  },
+  {
+   "key": "alpiarca",
+   "name": "Alpiarça",
+   "y2026": {
+    "saude": 133015,
+    "educacao": 1384687,
+    "cultura": 0,
+    "acao_social": 67198,
+    "total": 1584900
+   },
+   "y2027": {
+    "saude": 136673,
+    "educacao": 1414727,
+    "cultura": 0,
+    "acao_social": 68917,
+    "total": 1620317
+   }
+  },
+  {
+   "key": "alter do chao",
+   "name": "Alter do Chão",
+   "y2026": {
+    "saude": 0,
+    "educacao": 899779,
+    "cultura": 0,
+    "acao_social": 102484,
+    "total": 1002263
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 925478,
+    "cultura": 0,
+    "acao_social": 105015,
+    "total": 1030493
+   }
+  },
+  {
+   "key": "alvaiazere",
+   "name": "Alvaiázere",
+   "y2026": {
+    "saude": 149549,
+    "educacao": 747984,
+    "cultura": 0,
+    "acao_social": 135071,
+    "total": 1032604
+   },
+   "y2027": {
+    "saude": 153706,
+    "educacao": 766764,
+    "cultura": 0,
+    "acao_social": 138351,
+    "total": 1058821
+   }
+  },
+  {
+   "key": "alvito",
+   "name": "Alvito",
+   "y2026": {
+    "saude": 0,
+    "educacao": 562299,
+    "cultura": 0,
+    "acao_social": 130006,
+    "total": 692305
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 577417,
+    "cultura": 0,
+    "acao_social": 133170,
+    "total": 710587
+   }
+  },
+  {
+   "key": "amadora",
+   "name": "Amadora",
+   "y2026": {
+    "saude": 2464943,
+    "educacao": 18839574,
+    "cultura": 0,
+    "acao_social": 1372184,
+    "total": 22676701
+   },
+   "y2027": {
+    "saude": 2525243,
+    "educacao": 19435067,
+    "cultura": 0,
+    "acao_social": 1405362,
+    "total": 23365672
+   }
+  },
+  {
+   "key": "amarante",
+   "name": "Amarante",
+   "y2026": {
+    "saude": 683752,
+    "educacao": 4823255,
+    "cultura": 0,
+    "acao_social": 627492,
+    "total": 6134499
+   },
+   "y2027": {
+    "saude": 701367,
+    "educacao": 4942168,
+    "cultura": 0,
+    "acao_social": 643381,
+    "total": 6286916
+   }
+  },
+  {
+   "key": "amares",
+   "name": "Amares",
+   "y2026": {
+    "saude": 539074,
+    "educacao": 2809342,
+    "cultura": 0,
+    "acao_social": 144036,
+    "total": 3492452
+   },
+   "y2027": {
+    "saude": 553520,
+    "educacao": 2891307,
+    "cultura": 0,
+    "acao_social": 147523,
+    "total": 3592350
+   }
+  },
+  {
+   "key": "anadia",
+   "name": "Anadia",
+   "y2026": {
+    "saude": 522257,
+    "educacao": 2406390,
+    "cultura": 0,
+    "acao_social": 188939,
+    "total": 3117586
+   },
+   "y2027": {
+    "saude": 536091,
+    "educacao": 2483863,
+    "cultura": 0,
+    "acao_social": 193497,
+    "total": 3213451
+   }
+  },
+  {
+   "key": "ansiao",
+   "name": "Ansião",
+   "y2026": {
+    "saude": 268251,
+    "educacao": 1506697,
+    "cultura": 0,
+    "acao_social": 161713,
+    "total": 1936661
+   },
+   "y2027": {
+    "saude": 275503,
+    "educacao": 1551300,
+    "cultura": 0,
+    "acao_social": 165606,
+    "total": 1992409
+   }
+  },
+  {
+   "key": "arcos de valdevez",
+   "name": "Arcos de Valdevez",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3200849,
+    "cultura": 0,
+    "acao_social": 271940,
+    "total": 3472789
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3302069,
+    "cultura": 0,
+    "acao_social": 278369,
+    "total": 3580438
+   }
+  },
+  {
+   "key": "arganil",
+   "name": "Arganil",
+   "y2026": {
+    "saude": 497675,
+    "educacao": 1894886,
+    "cultura": 0,
+    "acao_social": 134518,
+    "total": 2527079
+   },
+   "y2027": {
+    "saude": 511000,
+    "educacao": 1944747,
+    "cultura": 0,
+    "acao_social": 137786,
+    "total": 2593533
+   }
+  },
+  {
+   "key": "armamar",
+   "name": "Armamar",
+   "y2026": {
+    "saude": 296520,
+    "educacao": 1722215,
+    "cultura": 0,
+    "acao_social": 182105,
+    "total": 2200840
+   },
+   "y2027": {
+    "saude": 304391,
+    "educacao": 1775190,
+    "cultura": 0,
+    "acao_social": 186605,
+    "total": 2266186
+   }
+  },
+  {
+   "key": "arouca",
+   "name": "Arouca",
+   "y2026": {
+    "saude": 930612,
+    "educacao": 2768868,
+    "cultura": 0,
+    "acao_social": 222340,
+    "total": 3921820
+   },
+   "y2027": {
+    "saude": 953578,
+    "educacao": 2831620,
+    "cultura": 0,
+    "acao_social": 227627,
+    "total": 4012825
+   }
+  },
+  {
+   "key": "arraiolos",
+   "name": "Arraiolos",
+   "y2026": {
+    "saude": 211926,
+    "educacao": 732035,
+    "cultura": 0,
+    "acao_social": 99046,
+    "total": 1043007
+   },
+   "y2027": {
+    "saude": 217853,
+    "educacao": 737730,
+    "cultura": 0,
+    "acao_social": 101498,
+    "total": 1057081
+   }
+  },
+  {
+   "key": "arronches",
+   "name": "Arronches",
+   "y2026": {
+    "saude": 0,
+    "educacao": 787752,
+    "cultura": 0,
+    "acao_social": 111301,
+    "total": 899053
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 839844,
+    "cultura": 0,
+    "acao_social": 114035,
+    "total": 953879
+   }
+  },
+  {
+   "key": "arruda dos vinhos",
+   "name": "Arruda dos Vinhos",
+   "y2026": {
+    "saude": 342904,
+    "educacao": 1032915,
+    "cultura": 0,
+    "acao_social": 138417,
+    "total": 1514236
+   },
+   "y2027": {
+    "saude": 351524,
+    "educacao": 1061014,
+    "cultura": 0,
+    "acao_social": 141774,
+    "total": 1554312
+   }
+  },
+  {
+   "key": "aveiro",
+   "name": "Aveiro",
+   "y2026": {
+    "saude": 1203921,
+    "educacao": 8227921,
+    "cultura": 459629,
+    "acao_social": 1052735,
+    "total": 10944206
+   },
+   "y2027": {
+    "saude": 1234728,
+    "educacao": 8446389,
+    "cultura": 472760,
+    "acao_social": 1077122,
+    "total": 11230999
+   }
+  },
+  {
+   "key": "avis",
+   "name": "Avis",
+   "y2026": {
+    "saude": 0,
+    "educacao": 639342,
+    "cultura": 0,
+    "acao_social": 98372,
+    "total": 737714
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 662108,
+    "cultura": 0,
+    "acao_social": 100808,
+    "total": 762916
+   }
+  },
+  {
+   "key": "azambuja",
+   "name": "Azambuja",
+   "y2026": {
+    "saude": 523232,
+    "educacao": 2855591,
+    "cultura": 0,
+    "acao_social": 272298,
+    "total": 3651121
+   },
+   "y2027": {
+    "saude": 536234,
+    "educacao": 2905419,
+    "cultura": 0,
+    "acao_social": 278917,
+    "total": 3720570
+   }
+  },
+  {
+   "key": "baiao",
+   "name": "Baião",
+   "y2026": {
+    "saude": 723868,
+    "educacao": 2971556,
+    "cultura": 0,
+    "acao_social": 379480,
+    "total": 4074904
+   },
+   "y2027": {
+    "saude": 742937,
+    "educacao": 3067518,
+    "cultura": 0,
+    "acao_social": 388382,
+    "total": 4198837
+   }
+  },
+  {
+   "key": "barcelos",
+   "name": "Barcelos",
+   "y2026": {
+    "saude": 1773084,
+    "educacao": 11197388,
+    "cultura": 0,
+    "acao_social": 561821,
+    "total": 13532293
+   },
+   "y2027": {
+    "saude": 1818113,
+    "educacao": 11554359,
+    "cultura": 0,
+    "acao_social": 574917,
+    "total": 13947389
+   }
+  },
+  {
+   "key": "barrancos",
+   "name": "Barrancos",
+   "y2026": {
+    "saude": 0,
+    "educacao": 531404,
+    "cultura": 0,
+    "acao_social": 128929,
+    "total": 660333
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 544960,
+    "cultura": 0,
+    "acao_social": 132068,
+    "total": 677028
+   }
+  },
+  {
+   "key": "barreiro",
+   "name": "Barreiro",
+   "y2026": {
+    "saude": 1364227,
+    "educacao": 10042996,
+    "cultura": 0,
+    "acao_social": 791937,
+    "total": 12199160
+   },
+   "y2027": {
+    "saude": 1398024,
+    "educacao": 10293367,
+    "cultura": 0,
+    "acao_social": 810732,
+    "total": 12502123
+   }
+  },
+  {
+   "key": "batalha",
+   "name": "Batalha",
+   "y2026": {
+    "saude": 223331,
+    "educacao": 2261311,
+    "cultura": 0,
+    "acao_social": 276340,
+    "total": 2760982
+   },
+   "y2027": {
+    "saude": 229551,
+    "educacao": 2300112,
+    "cultura": 0,
+    "acao_social": 283132,
+    "total": 2812795
+   }
+  },
+  {
+   "key": "beja",
+   "name": "Beja",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3890095,
+    "cultura": 0,
+    "acao_social": 543122,
+    "total": 4433217
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 4014595,
+    "cultura": 0,
+    "acao_social": 556667,
+    "total": 4571262
+   }
+  },
+  {
+   "key": "belmonte",
+   "name": "Belmonte",
+   "y2026": {
+    "saude": 184314,
+    "educacao": 906275,
+    "cultura": 17781,
+    "acao_social": 65458,
+    "total": 1173828
+   },
+   "y2027": {
+    "saude": 189271,
+    "educacao": 929613,
+    "cultura": 18311,
+    "acao_social": 67137,
+    "total": 1204332
+   }
+  },
+  {
+   "key": "benavente",
+   "name": "Benavente",
+   "y2026": {
+    "saude": 867618,
+    "educacao": 3341215,
+    "cultura": 0,
+    "acao_social": 401461,
+    "total": 4610294
+   },
+   "y2027": {
+    "saude": 889440,
+    "educacao": 3438348,
+    "cultura": 0,
+    "acao_social": 410868,
+    "total": 4738656
+   }
+  },
+  {
+   "key": "bombarral",
+   "name": "Bombarral",
+   "y2026": {
+    "saude": 275910,
+    "educacao": 1557066,
+    "cultura": 0,
+    "acao_social": 81648,
+    "total": 1914624
+   },
+   "y2027": {
+    "saude": 283208,
+    "educacao": 1589072,
+    "cultura": 0,
+    "acao_social": 83700,
+    "total": 1955980
+   }
+  },
+  {
+   "key": "borba",
+   "name": "Borba",
+   "y2026": {
+    "saude": 211424,
+    "educacao": 1235214,
+    "cultura": 0,
+    "acao_social": 219837,
+    "total": 1666475
+   },
+   "y2027": {
+    "saude": 217215,
+    "educacao": 1257138,
+    "cultura": 0,
+    "acao_social": 225277,
+    "total": 1699630
+   }
+  },
+  {
+   "key": "boticas",
+   "name": "Boticas",
+   "y2026": {
+    "saude": 260851,
+    "educacao": 866129,
+    "cultura": 0,
+    "acao_social": 187987,
+    "total": 1314967
+   },
+   "y2027": {
+    "saude": 267631,
+    "educacao": 897054,
+    "cultura": 0,
+    "acao_social": 192485,
+    "total": 1357170
+   }
+  },
+  {
+   "key": "braga",
+   "name": "Braga",
+   "y2026": {
+    "saude": 2995383,
+    "educacao": 25980046,
+    "cultura": 0,
+    "acao_social": 1311007,
+    "total": 30286436
+   },
+   "y2027": {
+    "saude": 3073047,
+    "educacao": 26672857,
+    "cultura": 0,
+    "acao_social": 1341370,
+    "total": 31087274
+   }
+  },
+  {
+   "key": "braganca",
+   "name": "Bragança",
+   "y2026": {
+    "saude": 0,
+    "educacao": 5348106,
+    "cultura": 0,
+    "acao_social": 330630,
+    "total": 5678736
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 5495907,
+    "cultura": 0,
+    "acao_social": 338441,
+    "total": 5834348
+   }
+  },
+  {
+   "key": "cabeceiras de basto",
+   "name": "Cabeceiras de Basto",
+   "y2026": {
+    "saude": 687294,
+    "educacao": 2969498,
+    "cultura": 0,
+    "acao_social": 221612,
+    "total": 3878404
+   },
+   "y2027": {
+    "saude": 705847,
+    "educacao": 3064384,
+    "cultura": 0,
+    "acao_social": 226883,
+    "total": 3997114
+   }
+  },
+  {
+   "key": "cadaval",
+   "name": "Cadaval",
+   "y2026": {
+    "saude": 342365,
+    "educacao": 1351164,
+    "cultura": 0,
+    "acao_social": 211210,
+    "total": 1904739
+   },
+   "y2027": {
+    "saude": 350760,
+    "educacao": 1385338,
+    "cultura": 0,
+    "acao_social": 216329,
+    "total": 1952427
+   }
+  },
+  {
+   "key": "caldas da rainha",
+   "name": "Caldas da Rainha",
+   "y2026": {
+    "saude": 846074,
+    "educacao": 5480890,
+    "cultura": 169757,
+    "acao_social": 416362,
+    "total": 6913083
+   },
+   "y2027": {
+    "saude": 867319,
+    "educacao": 5653131,
+    "cultura": 174701,
+    "acao_social": 426970,
+    "total": 7122121
+   }
+  },
+  {
+   "key": "caminha",
+   "name": "Caminha",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2186074,
+    "cultura": 0,
+    "acao_social": 265715,
+    "total": 2451789
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2270020,
+    "cultura": 0,
+    "acao_social": 272001,
+    "total": 2542021
+   }
+  },
+  {
+   "key": "campo maior",
+   "name": "Campo Maior",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1596560,
+    "cultura": 0,
+    "acao_social": 243468,
+    "total": 1840028
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1639831,
+    "cultura": 0,
+    "acao_social": 249242,
+    "total": 1889073
+   }
+  },
+  {
+   "key": "cantanhede",
+   "name": "Cantanhede",
+   "y2026": {
+    "saude": 663254,
+    "educacao": 3751534,
+    "cultura": 0,
+    "acao_social": 270762,
+    "total": 4685550
+   },
+   "y2027": {
+    "saude": 680417,
+    "educacao": 3829595,
+    "cultura": 0,
+    "acao_social": 277482,
+    "total": 4787494
+   }
+  },
+  {
+   "key": "carrazeda de ansiaes",
+   "name": "Carrazeda de Ansiães",
+   "y2026": {
+    "saude": 0,
+    "educacao": 837183,
+    "cultura": 0,
+    "acao_social": 52455,
+    "total": 889638
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 862141,
+    "cultura": 0,
+    "acao_social": 53835,
+    "total": 915976
+   }
+  },
+  {
+   "key": "carregal do sal",
+   "name": "Carregal do Sal",
+   "y2026": {
+    "saude": 255506,
+    "educacao": 1846821,
+    "cultura": 0,
+    "acao_social": 303838,
+    "total": 2406165
+   },
+   "y2027": {
+    "saude": 262291,
+    "educacao": 1895256,
+    "cultura": 0,
+    "acao_social": 311326,
+    "total": 2468873
+   }
+  },
+  {
+   "key": "cartaxo",
+   "name": "Cartaxo",
+   "y2026": {
+    "saude": 542866,
+    "educacao": 4176545,
+    "cultura": 0,
+    "acao_social": 376203,
+    "total": 5095614
+   },
+   "y2027": {
+    "saude": 556540,
+    "educacao": 4296302,
+    "cultura": 0,
+    "acao_social": 385619,
+    "total": 5238461
+   }
+  },
+  {
+   "key": "cascais",
+   "name": "Cascais",
+   "y2026": {
+    "saude": 2666837,
+    "educacao": 17561539,
+    "cultura": 0,
+    "acao_social": 1454390,
+    "total": 21682766
+   },
+   "y2027": {
+    "saude": 2731604,
+    "educacao": 17787134,
+    "cultura": 0,
+    "acao_social": 1488260,
+    "total": 22006998
+   }
+  },
+  {
+   "key": "castanheira de pera",
+   "name": "Castanheira de Pera",
+   "y2026": {
+    "saude": 234031,
+    "educacao": 560939,
+    "cultura": 0,
+    "acao_social": 130482,
+    "total": 925452
+   },
+   "y2027": {
+    "saude": 240254,
+    "educacao": 575637,
+    "cultura": 0,
+    "acao_social": 133657,
+    "total": 949548
+   }
+  },
+  {
+   "key": "castelo branco",
+   "name": "Castelo Branco",
+   "y2026": {
+    "saude": 0,
+    "educacao": 6547477,
+    "cultura": 295313,
+    "acao_social": 350349,
+    "total": 7193139
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 6754719,
+    "cultura": 303882,
+    "acao_social": 358965,
+    "total": 7417566
+   }
+  },
+  {
+   "key": "castelo de paiva",
+   "name": "Castelo de Paiva",
+   "y2026": {
+    "saude": 398766,
+    "educacao": 2384227,
+    "cultura": 0,
+    "acao_social": 179804,
+    "total": 2962797
+   },
+   "y2027": {
+    "saude": 408913,
+    "educacao": 2402091,
+    "cultura": 0,
+    "acao_social": 184113,
+    "total": 2995117
+   }
+  },
+  {
+   "key": "castelo de vide",
+   "name": "Castelo de Vide",
+   "y2026": {
+    "saude": 0,
+    "educacao": 663516,
+    "cultura": 0,
+    "acao_social": 100796,
+    "total": 764312
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 679870,
+    "cultura": 0,
+    "acao_social": 103288,
+    "total": 783158
+   }
+  },
+  {
+   "key": "castro daire",
+   "name": "Castro Daire",
+   "y2026": {
+    "saude": 273615,
+    "educacao": 2110524,
+    "cultura": 0,
+    "acao_social": 206914,
+    "total": 2591053
+   },
+   "y2027": {
+    "saude": 280765,
+    "educacao": 2170606,
+    "cultura": 0,
+    "acao_social": 211846,
+    "total": 2663217
+   }
+  },
+  {
+   "key": "castro marim",
+   "name": "Castro Marim",
+   "y2026": {
+    "saude": 187827,
+    "educacao": 865592,
+    "cultura": 0,
+    "acao_social": 135272,
+    "total": 1188691
+   },
+   "y2027": {
+    "saude": 192867,
+    "educacao": 887406,
+    "cultura": 0,
+    "acao_social": 138557,
+    "total": 1218830
+   }
+  },
+  {
+   "key": "castro verde",
+   "name": "Castro Verde",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1465260,
+    "cultura": 0,
+    "acao_social": 135848,
+    "total": 1601108
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1503522,
+    "cultura": 0,
+    "acao_social": 139146,
+    "total": 1642668
+   }
+  },
+  {
+   "key": "celorico da beira",
+   "name": "Celorico da Beira",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1079395,
+    "cultura": 0,
+    "acao_social": 204711,
+    "total": 1284106
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1110016,
+    "cultura": 0,
+    "acao_social": 209593,
+    "total": 1319609
+   }
+  },
+  {
+   "key": "celorico de basto",
+   "name": "Celorico de Basto",
+   "y2026": {
+    "saude": 1130806,
+    "educacao": 3035905,
+    "cultura": 0,
+    "acao_social": 246395,
+    "total": 4413106
+   },
+   "y2027": {
+    "saude": 1158958,
+    "educacao": 3106930,
+    "cultura": 0,
+    "acao_social": 252237,
+    "total": 4518125
+   }
+  },
+  {
+   "key": "chamusca",
+   "name": "Chamusca",
+   "y2026": {
+    "saude": 347280,
+    "educacao": 959267,
+    "cultura": 0,
+    "acao_social": 129387,
+    "total": 1435934
+   },
+   "y2027": {
+    "saude": 356471,
+    "educacao": 962912,
+    "cultura": 0,
+    "acao_social": 132536,
+    "total": 1451919
+   }
+  },
+  {
+   "key": "chaves",
+   "name": "Chaves",
+   "y2026": {
+    "saude": 920046,
+    "educacao": 4974607,
+    "cultura": 0,
+    "acao_social": 660366,
+    "total": 6555019
+   },
+   "y2027": {
+    "saude": 945262,
+    "educacao": 5106183,
+    "cultura": 0,
+    "acao_social": 675746,
+    "total": 6727191
+   }
+  },
+  {
+   "key": "cinfaes",
+   "name": "Cinfães",
+   "y2026": {
+    "saude": 764000,
+    "educacao": 3931874,
+    "cultura": 0,
+    "acao_social": 391746,
+    "total": 5087620
+   },
+   "y2027": {
+    "saude": 783478,
+    "educacao": 4013342,
+    "cultura": 0,
+    "acao_social": 401176,
+    "total": 5197996
+   }
+  },
+  {
+   "key": "coimbra",
+   "name": "Coimbra",
+   "y2026": {
+    "saude": 2124252,
+    "educacao": 16035840,
+    "cultura": 0,
+    "acao_social": 1210221,
+    "total": 19370313
+   },
+   "y2027": {
+    "saude": 2176128,
+    "educacao": 16565804,
+    "cultura": 0,
+    "acao_social": 1239938,
+    "total": 19981870
+   }
+  },
+  {
+   "key": "condeixa-a-nova",
+   "name": "Condeixa-a-Nova",
+   "y2026": {
+    "saude": 331023,
+    "educacao": 1561554,
+    "cultura": 0,
+    "acao_social": 154449,
+    "total": 2047026
+   },
+   "y2027": {
+    "saude": 339697,
+    "educacao": 1598794,
+    "cultura": 0,
+    "acao_social": 158218,
+    "total": 2096709
+   }
+  },
+  {
+   "key": "constancia",
+   "name": "Constância",
+   "y2026": {
+    "saude": 214009,
+    "educacao": 759383,
+    "cultura": 0,
+    "acao_social": 59535,
+    "total": 1032927
+   },
+   "y2027": {
+    "saude": 219527,
+    "educacao": 780197,
+    "cultura": 0,
+    "acao_social": 61078,
+    "total": 1060802
+   }
+  },
+  {
+   "key": "coruche",
+   "name": "Coruche",
+   "y2026": {
+    "saude": 507695,
+    "educacao": 2510835,
+    "cultura": 0,
+    "acao_social": 223833,
+    "total": 3242363
+   },
+   "y2027": {
+    "saude": 520313,
+    "educacao": 2582774,
+    "cultura": 0,
+    "acao_social": 229156,
+    "total": 3332243
+   }
+  },
+  {
+   "key": "covilha",
+   "name": "Covilhã",
+   "y2026": {
+    "saude": 929772,
+    "educacao": 6940894,
+    "cultura": 0,
+    "acao_social": 371883,
+    "total": 8242549
+   },
+   "y2027": {
+    "saude": 954177,
+    "educacao": 7158429,
+    "cultura": 0,
+    "acao_social": 381231,
+    "total": 8493837
+   }
+  },
+  {
+   "key": "crato",
+   "name": "Crato",
+   "y2026": {
+    "saude": 0,
+    "educacao": 590162,
+    "cultura": 0,
+    "acao_social": 117040,
+    "total": 707202
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 600316,
+    "cultura": 0,
+    "acao_social": 119905,
+    "total": 720221
+   }
+  },
+  {
+   "key": "cuba",
+   "name": "Cuba",
+   "y2026": {
+    "saude": 0,
+    "educacao": 791212,
+    "cultura": 0,
+    "acao_social": 132676,
+    "total": 923888
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 811917,
+    "cultura": 0,
+    "acao_social": 135901,
+    "total": 947818
+   }
+  },
+  {
+   "key": "elvas",
+   "name": "Elvas",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3073838,
+    "cultura": 43704,
+    "acao_social": 503574,
+    "total": 3621116
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3163056,
+    "cultura": 44964,
+    "acao_social": 516245,
+    "total": 3724265
+   }
+  },
+  {
+   "key": "entroncamento",
+   "name": "Entroncamento",
+   "y2026": {
+    "saude": 333616,
+    "educacao": 2677088,
+    "cultura": 0,
+    "acao_social": 219738,
+    "total": 3230442
+   },
+   "y2027": {
+    "saude": 342038,
+    "educacao": 2748960,
+    "cultura": 0,
+    "acao_social": 224967,
+    "total": 3315965
+   }
+  },
+  {
+   "key": "espinho",
+   "name": "Espinho",
+   "y2026": {
+    "saude": 608699,
+    "educacao": 5409395,
+    "cultura": 0,
+    "acao_social": 441806,
+    "total": 6459900
+   },
+   "y2027": {
+    "saude": 623311,
+    "educacao": 5556689,
+    "cultura": 0,
+    "acao_social": 452333,
+    "total": 6632333
+   }
+  },
+  {
+   "key": "esposende",
+   "name": "Esposende",
+   "y2026": {
+    "saude": 649381,
+    "educacao": 4295906,
+    "cultura": 0,
+    "acao_social": 260839,
+    "total": 5206126
+   },
+   "y2027": {
+    "saude": 666123,
+    "educacao": 4407285,
+    "cultura": 0,
+    "acao_social": 267160,
+    "total": 5340568
+   }
+  },
+  {
+   "key": "estarreja",
+   "name": "Estarreja",
+   "y2026": {
+    "saude": 515464,
+    "educacao": 2896640,
+    "cultura": 0,
+    "acao_social": 243144,
+    "total": 3655248
+   },
+   "y2027": {
+    "saude": 528155,
+    "educacao": 2943593,
+    "cultura": 0,
+    "acao_social": 248910,
+    "total": 3720658
+   }
+  },
+  {
+   "key": "estremoz",
+   "name": "Estremoz",
+   "y2026": {
+    "saude": 627686,
+    "educacao": 1901654,
+    "cultura": 19711,
+    "acao_social": 257797,
+    "total": 2806848
+   },
+   "y2027": {
+    "saude": 644119,
+    "educacao": 1951375,
+    "cultura": 20280,
+    "acao_social": 263901,
+    "total": 2879675
+   }
+  },
+  {
+   "key": "evora",
+   "name": "Évora",
+   "y2026": {
+    "saude": 826713,
+    "educacao": 6310086,
+    "cultura": 1594,
+    "acao_social": 457925,
+    "total": 7596318
+   },
+   "y2027": {
+    "saude": 847505,
+    "educacao": 6461030,
+    "cultura": 1631,
+    "acao_social": 469246,
+    "total": 7779412
+   }
+  },
+  {
+   "key": "fafe",
+   "name": "Fafe",
+   "y2026": {
+    "saude": 755630,
+    "educacao": 7589042,
+    "cultura": 0,
+    "acao_social": 401288,
+    "total": 8745960
+   },
+   "y2027": {
+    "saude": 775669,
+    "educacao": 7782514,
+    "cultura": 0,
+    "acao_social": 410692,
+    "total": 8968875
+   }
+  },
+  {
+   "key": "faro",
+   "name": "Faro",
+   "y2026": {
+    "saude": 846802,
+    "educacao": 9587415,
+    "cultura": 0,
+    "acao_social": 712582,
+    "total": 11146799
+   },
+   "y2027": {
+    "saude": 869271,
+    "educacao": 9882770,
+    "cultura": 0,
+    "acao_social": 731155,
+    "total": 11483196
+   }
+  },
+  {
+   "key": "felgueiras",
+   "name": "Felgueiras",
+   "y2026": {
+    "saude": 886195,
+    "educacao": 7789991,
+    "cultura": 0,
+    "acao_social": 475787,
+    "total": 9151973
+   },
+   "y2027": {
+    "saude": 909709,
+    "educacao": 8019588,
+    "cultura": 0,
+    "acao_social": 487355,
+    "total": 9416652
+   }
+  },
+  {
+   "key": "ferreira do alentejo",
+   "name": "Ferreira do Alentejo",
+   "y2026": {
+    "saude": 0,
+    "educacao": 867076,
+    "cultura": 0,
+    "acao_social": 286316,
+    "total": 1153392
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 892973,
+    "cultura": 0,
+    "acao_social": 293477,
+    "total": 1186450
+   }
+  },
+  {
+   "key": "ferreira do zezere",
+   "name": "Ferreira do Zêzere",
+   "y2026": {
+    "saude": 226947,
+    "educacao": 884184,
+    "cultura": 0,
+    "acao_social": 160468,
+    "total": 1271599
+   },
+   "y2027": {
+    "saude": 233006,
+    "educacao": 898225,
+    "cultura": 0,
+    "acao_social": 164371,
+    "total": 1295602
+   }
+  },
+  {
+   "key": "figueira da foz",
+   "name": "Figueira da Foz",
+   "y2026": {
+    "saude": 899538,
+    "educacao": 7254989,
+    "cultura": 0,
+    "acao_social": 615809,
+    "total": 8770336
+   },
+   "y2027": {
+    "saude": 922540,
+    "educacao": 7510700,
+    "cultura": 0,
+    "acao_social": 630774,
+    "total": 9064014
+   }
+  },
+  {
+   "key": "figueira de castelo rodrigo",
+   "name": "Figueira de Castelo Rodrigo",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1041644,
+    "cultura": 0,
+    "acao_social": 146126,
+    "total": 1187770
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1071336,
+    "cultura": 0,
+    "acao_social": 149724,
+    "total": 1221060
+   }
+  },
+  {
+   "key": "figueiro dos vinhos",
+   "name": "Figueiró dos Vinhos",
+   "y2026": {
+    "saude": 199727,
+    "educacao": 1241408,
+    "cultura": 0,
+    "acao_social": 255154,
+    "total": 1696289
+   },
+   "y2027": {
+    "saude": 205152,
+    "educacao": 1274160,
+    "cultura": 0,
+    "acao_social": 261403,
+    "total": 1740715
+   }
+  },
+  {
+   "key": "fornos de algodres",
+   "name": "Fornos de Algodres",
+   "y2026": {
+    "saude": 0,
+    "educacao": 829875,
+    "cultura": 0,
+    "acao_social": 169290,
+    "total": 999165
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 852459,
+    "cultura": 0,
+    "acao_social": 173358,
+    "total": 1025817
+   }
+  },
+  {
+   "key": "freixo de espada a cinta",
+   "name": "Freixo de Espada à Cinta",
+   "y2026": {
+    "saude": 0,
+    "educacao": 781309,
+    "cultura": 0,
+    "acao_social": 49568,
+    "total": 830877
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 802303,
+    "cultura": 0,
+    "acao_social": 50882,
+    "total": 853185
+   }
+  },
+  {
+   "key": "fronteira",
+   "name": "Fronteira",
+   "y2026": {
+    "saude": 0,
+    "educacao": 696227,
+    "cultura": 0,
+    "acao_social": 96115,
+    "total": 792342
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 712776,
+    "cultura": 0,
+    "acao_social": 98500,
+    "total": 811276
+   }
+  },
+  {
+   "key": "fundao",
+   "name": "Fundão",
+   "y2026": {
+    "saude": 569552,
+    "educacao": 3266991,
+    "cultura": 0,
+    "acao_social": 300272,
+    "total": 4136815
+   },
+   "y2027": {
+    "saude": 584617,
+    "educacao": 3346883,
+    "cultura": 0,
+    "acao_social": 307944,
+    "total": 4239444
+   }
+  },
+  {
+   "key": "gaviao",
+   "name": "Gavião",
+   "y2026": {
+    "saude": 0,
+    "educacao": 646128,
+    "cultura": 15406,
+    "acao_social": 67200,
+    "total": 728734
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 662331,
+    "cultura": 15861,
+    "acao_social": 68920,
+    "total": 747112
+   }
+  },
+  {
+   "key": "gois",
+   "name": "Góis",
+   "y2026": {
+    "saude": 142919,
+    "educacao": 899314,
+    "cultura": 0,
+    "acao_social": 77002,
+    "total": 1119235
+   },
+   "y2027": {
+    "saude": 146922,
+    "educacao": 915534,
+    "cultura": 0,
+    "acao_social": 78947,
+    "total": 1141403
+   }
+  },
+  {
+   "key": "golega",
+   "name": "Golegã",
+   "y2026": {
+    "saude": 143708,
+    "educacao": 721805,
+    "cultura": 0,
+    "acao_social": 176409,
+    "total": 1041922
+   },
+   "y2027": {
+    "saude": 147836,
+    "educacao": 739695,
+    "cultura": 0,
+    "acao_social": 180640,
+    "total": 1068171
+   }
+  },
+  {
+   "key": "gondomar",
+   "name": "Gondomar",
+   "y2026": {
+    "saude": 2321713,
+    "educacao": 15819213,
+    "cultura": 0,
+    "acao_social": 1722827,
+    "total": 19863753
+   },
+   "y2027": {
+    "saude": 2380196,
+    "educacao": 16193975,
+    "cultura": 0,
+    "acao_social": 1764984,
+    "total": 20339155
+   }
+  },
+  {
+   "key": "gouveia",
+   "name": "Gouveia",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1987678,
+    "cultura": 0,
+    "acao_social": 268228,
+    "total": 2255906
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2042229,
+    "cultura": 0,
+    "acao_social": 274571,
+    "total": 2316800
+   }
+  },
+  {
+   "key": "grandola",
+   "name": "Grândola",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2390161,
+    "cultura": 0,
+    "acao_social": 227449,
+    "total": 2617610
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2502441,
+    "cultura": 0,
+    "acao_social": 232935,
+    "total": 2735376
+   }
+  },
+  {
+   "key": "guarda",
+   "name": "Guarda",
+   "y2026": {
+    "saude": 0,
+    "educacao": 6068397,
+    "cultura": 169282,
+    "acao_social": 558318,
+    "total": 6795997
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 6237270,
+    "cultura": 174091,
+    "acao_social": 571334,
+    "total": 6982695
+   }
+  },
+  {
+   "key": "guimaraes",
+   "name": "Guimarães",
+   "y2026": {
+    "saude": 2023920,
+    "educacao": 21995745,
+    "cultura": 0,
+    "acao_social": 896064,
+    "total": 24915729
+   },
+   "y2027": {
+    "saude": 2073386,
+    "educacao": 22558946,
+    "cultura": 0,
+    "acao_social": 916883,
+    "total": 25549215
+   }
+  },
+  {
+   "key": "idanha-a-nova",
+   "name": "Idanha-a-Nova",
+   "y2026": {
+    "saude": 0,
+    "educacao": 793415,
+    "cultura": 0,
+    "acao_social": 139744,
+    "total": 933159
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 824311,
+    "cultura": 0,
+    "acao_social": 143192,
+    "total": 967503
+   }
+  },
+  {
+   "key": "ilhavo",
+   "name": "Ílhavo",
+   "y2026": {
+    "saude": 540581,
+    "educacao": 3805588,
+    "cultura": 0,
+    "acao_social": 395790,
+    "total": 4741959
+   },
+   "y2027": {
+    "saude": 554206,
+    "educacao": 3879532,
+    "cultura": 0,
+    "acao_social": 405068,
+    "total": 4838806
+   }
+  },
+  {
+   "key": "lagoa",
+   "name": "Lagoa",
+   "y2026": {
+    "saude": 479366,
+    "educacao": 3182744,
+    "cultura": 0,
+    "acao_social": 326309,
+    "total": 3988419
+   },
+   "y2027": {
+    "saude": 492189,
+    "educacao": 3269270,
+    "cultura": 0,
+    "acao_social": 334278,
+    "total": 4095737
+   }
+  },
+  {
+   "key": "lagos",
+   "name": "Lagos",
+   "y2026": {
+    "saude": 502008,
+    "educacao": 3614568,
+    "cultura": 0,
+    "acao_social": 458218,
+    "total": 4574794
+   },
+   "y2027": {
+    "saude": 515345,
+    "educacao": 3714175,
+    "cultura": 0,
+    "acao_social": 469818,
+    "total": 4699338
+   }
+  },
+  {
+   "key": "lamego",
+   "name": "Lamego",
+   "y2026": {
+    "saude": 534563,
+    "educacao": 3697123,
+    "cultura": 0,
+    "acao_social": 357869,
+    "total": 4589555
+   },
+   "y2027": {
+    "saude": 547938,
+    "educacao": 3788086,
+    "cultura": 0,
+    "acao_social": 366275,
+    "total": 4702299
+   }
+  },
+  {
+   "key": "leiria",
+   "name": "Leiria",
+   "y2026": {
+    "saude": 1371226,
+    "educacao": 13005447,
+    "cultura": 0,
+    "acao_social": 714374,
+    "total": 15091047
+   },
+   "y2027": {
+    "saude": 1405747,
+    "educacao": 13318548,
+    "cultura": 0,
+    "acao_social": 731713,
+    "total": 15456008
+   }
+  },
+  {
+   "key": "lisboa",
+   "name": "Lisboa",
+   "y2026": {
+    "saude": 8824484,
+    "educacao": 45126839,
+    "cultura": 0,
+    "acao_social": 0,
+    "total": 53951323
+   },
+   "y2027": {
+    "saude": 9037061,
+    "educacao": 46272699,
+    "cultura": 0,
+    "acao_social": 0,
+    "total": 55309760
+   }
+  },
+  {
+   "key": "loule",
+   "name": "Loulé",
+   "y2026": {
+    "saude": 863597,
+    "educacao": 12561822,
+    "cultura": 0,
+    "acao_social": 439831,
+    "total": 13865250
+   },
+   "y2027": {
+    "saude": 886685,
+    "educacao": 13078492,
+    "cultura": 0,
+    "acao_social": 450453,
+    "total": 14415630
+   }
+  },
+  {
+   "key": "loures",
+   "name": "Loures",
+   "y2026": {
+    "saude": 3331011,
+    "educacao": 27406509,
+    "cultura": 0,
+    "acao_social": 1607921,
+    "total": 32345441
+   },
+   "y2027": {
+    "saude": 3410730,
+    "educacao": 28249274,
+    "cultura": 0,
+    "acao_social": 1649822,
+    "total": 33309826
+   }
+  },
+  {
+   "key": "lourinha",
+   "name": "Lourinhã",
+   "y2026": {
+    "saude": 574404,
+    "educacao": 3524590,
+    "cultura": 0,
+    "acao_social": 369339,
+    "total": 4468333
+   },
+   "y2027": {
+    "saude": 588621,
+    "educacao": 3617001,
+    "cultura": 0,
+    "acao_social": 378822,
+    "total": 4584444
+   }
+  },
+  {
+   "key": "lousa",
+   "name": "Lousã",
+   "y2026": {
+    "saude": 303443,
+    "educacao": 2253074,
+    "cultura": 0,
+    "acao_social": 276183,
+    "total": 2832700
+   },
+   "y2027": {
+    "saude": 311407,
+    "educacao": 2308797,
+    "cultura": 0,
+    "acao_social": 282958,
+    "total": 2903162
+   }
+  },
+  {
+   "key": "lousada",
+   "name": "Lousada",
+   "y2026": {
+    "saude": 671376,
+    "educacao": 8705355,
+    "cultura": 0,
+    "acao_social": 549280,
+    "total": 9926011
+   },
+   "y2027": {
+    "saude": 689133,
+    "educacao": 8967605,
+    "cultura": 0,
+    "acao_social": 562556,
+    "total": 10219294
+   }
+  },
+  {
+   "key": "macao",
+   "name": "Mação",
+   "y2026": {
+    "saude": 220353,
+    "educacao": 917595,
+    "cultura": 0,
+    "acao_social": 101979,
+    "total": 1239927
+   },
+   "y2027": {
+    "saude": 226177,
+    "educacao": 942863,
+    "cultura": 0,
+    "acao_social": 104498,
+    "total": 1273538
+   }
+  },
+  {
+   "key": "macedo de cavaleiros",
+   "name": "Macedo de Cavaleiros",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1511228,
+    "cultura": 0,
+    "acao_social": 134558,
+    "total": 1645786
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1551384,
+    "cultura": 0,
+    "acao_social": 137826,
+    "total": 1689210
+   }
+  },
+  {
+   "key": "mafra",
+   "name": "Mafra",
+   "y2026": {
+    "saude": 1589058,
+    "educacao": 11710147,
+    "cultura": 0,
+    "acao_social": 565544,
+    "total": 13864749
+   },
+   "y2027": {
+    "saude": 1628201,
+    "educacao": 11985818,
+    "cultura": 0,
+    "acao_social": 579751,
+    "total": 14193770
+   }
+  },
+  {
+   "key": "maia",
+   "name": "Maia",
+   "y2026": {
+    "saude": 2017408,
+    "educacao": 11555145,
+    "cultura": 0,
+    "acao_social": 973125,
+    "total": 14545678
+   },
+   "y2027": {
+    "saude": 2065854,
+    "educacao": 11950495,
+    "cultura": 0,
+    "acao_social": 997427,
+    "total": 15013776
+   }
+  },
+  {
+   "key": "mangualde",
+   "name": "Mangualde",
+   "y2026": {
+    "saude": 441433,
+    "educacao": 2228174,
+    "cultura": 0,
+    "acao_social": 225260,
+    "total": 2894867
+   },
+   "y2027": {
+    "saude": 452723,
+    "educacao": 2286153,
+    "cultura": 0,
+    "acao_social": 230615,
+    "total": 2969491
+   }
+  },
+  {
+   "key": "manteigas",
+   "name": "Manteigas",
+   "y2026": {
+    "saude": 0,
+    "educacao": 633569,
+    "cultura": 0,
+    "acao_social": 63855,
+    "total": 697424
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 651066,
+    "cultura": 0,
+    "acao_social": 65497,
+    "total": 716563
+   }
+  },
+  {
+   "key": "marco de canaveses",
+   "name": "Marco de Canaveses",
+   "y2026": {
+    "saude": 889852,
+    "educacao": 7651480,
+    "cultura": 0,
+    "acao_social": 623581,
+    "total": 9164913
+   },
+   "y2027": {
+    "saude": 913271,
+    "educacao": 7860722,
+    "cultura": 0,
+    "acao_social": 638097,
+    "total": 9412090
+   }
+  },
+  {
+   "key": "marinha grande",
+   "name": "Marinha Grande",
+   "y2026": {
+    "saude": 687408,
+    "educacao": 4619356,
+    "cultura": 0,
+    "acao_social": 289551,
+    "total": 5596315
+   },
+   "y2027": {
+    "saude": 705015,
+    "educacao": 4724231,
+    "cultura": 0,
+    "acao_social": 296610,
+    "total": 5725856
+   }
+  },
+  {
+   "key": "marvao",
+   "name": "Marvão",
+   "y2026": {
+    "saude": 0,
+    "educacao": 840154,
+    "cultura": 0,
+    "acao_social": 99997,
+    "total": 940151
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 863214,
+    "cultura": 0,
+    "acao_social": 102471,
+    "total": 965685
+   }
+  },
+  {
+   "key": "matosinhos",
+   "name": "Matosinhos",
+   "y2026": {
+    "saude": 0,
+    "educacao": 19874067,
+    "cultura": 0,
+    "acao_social": 1453640,
+    "total": 21327707
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 20494702,
+    "cultura": 0,
+    "acao_social": 1492018,
+    "total": 21986720
+   }
+  },
+  {
+   "key": "mealhada",
+   "name": "Mealhada",
+   "y2026": {
+    "saude": 338599,
+    "educacao": 2408485,
+    "cultura": 0,
+    "acao_social": 231413,
+    "total": 2978497
+   },
+   "y2027": {
+    "saude": 347582,
+    "educacao": 2476427,
+    "cultura": 0,
+    "acao_social": 236909,
+    "total": 3060918
+   }
+  },
+  {
+   "key": "meda",
+   "name": "Meda",
+   "y2026": {
+    "saude": 0,
+    "educacao": 888551,
+    "cultura": 9862,
+    "acao_social": 108684,
+    "total": 1007097
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 921401,
+    "cultura": 10157,
+    "acao_social": 111358,
+    "total": 1042916
+   }
+  },
+  {
+   "key": "melgaco",
+   "name": "Melgaço",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1120961,
+    "cultura": 0,
+    "acao_social": 160866,
+    "total": 1281827
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1168528,
+    "cultura": 0,
+    "acao_social": 164740,
+    "total": 1333268
+   }
+  },
+  {
+   "key": "mertola",
+   "name": "Mértola",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1096996,
+    "cultura": 0,
+    "acao_social": 266116,
+    "total": 1363112
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1125784,
+    "cultura": 0,
+    "acao_social": 272685,
+    "total": 1398469
+   }
+  },
+  {
+   "key": "mesao frio",
+   "name": "Mesão Frio",
+   "y2026": {
+    "saude": 187790,
+    "educacao": 929892,
+    "cultura": 0,
+    "acao_social": 141072,
+    "total": 1258754
+   },
+   "y2027": {
+    "saude": 192834,
+    "educacao": 954314,
+    "cultura": 0,
+    "acao_social": 144491,
+    "total": 1291639
+   }
+  },
+  {
+   "key": "mira",
+   "name": "Mira",
+   "y2026": {
+    "saude": 259198,
+    "educacao": 1792954,
+    "cultura": 0,
+    "acao_social": 142507,
+    "total": 2194659
+   },
+   "y2027": {
+    "saude": 266224,
+    "educacao": 1844345,
+    "cultura": 0,
+    "acao_social": 145958,
+    "total": 2256527
+   }
+  },
+  {
+   "key": "miranda do corvo",
+   "name": "Miranda do Corvo",
+   "y2026": {
+    "saude": 238515,
+    "educacao": 1650446,
+    "cultura": 0,
+    "acao_social": 147509,
+    "total": 2036470
+   },
+   "y2027": {
+    "saude": 245074,
+    "educacao": 1698305,
+    "cultura": 0,
+    "acao_social": 151112,
+    "total": 2094491
+   }
+  },
+  {
+   "key": "miranda do douro",
+   "name": "Miranda do Douro",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1291813,
+    "cultura": 0,
+    "acao_social": 53713,
+    "total": 1345526
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1327381,
+    "cultura": 0,
+    "acao_social": 55122,
+    "total": 1382503
+   }
+  },
+  {
+   "key": "mirandela",
+   "name": "Mirandela",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2648878,
+    "cultura": 0,
+    "acao_social": 208780,
+    "total": 2857658
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2735798,
+    "cultura": 0,
+    "acao_social": 213756,
+    "total": 2949554
+   }
+  },
+  {
+   "key": "mogadouro",
+   "name": "Mogadouro",
+   "y2026": {
+    "saude": 0,
+    "educacao": 904555,
+    "cultura": 0,
+    "acao_social": 137638,
+    "total": 1042193
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 929301,
+    "cultura": 0,
+    "acao_social": 140977,
+    "total": 1070278
+   }
+  },
+  {
+   "key": "moimenta da beira",
+   "name": "Moimenta da Beira",
+   "y2026": {
+    "saude": 786980,
+    "educacao": 2506973,
+    "cultura": 0,
+    "acao_social": 203276,
+    "total": 3497229
+   },
+   "y2027": {
+    "saude": 805553,
+    "educacao": 2579889,
+    "cultura": 0,
+    "acao_social": 208125,
+    "total": 3593567
+   }
+  },
+  {
+   "key": "moita",
+   "name": "Moita",
+   "y2026": {
+    "saude": 880760,
+    "educacao": 7247353,
+    "cultura": 0,
+    "acao_social": 900619,
+    "total": 9028732
+   },
+   "y2027": {
+    "saude": 903160,
+    "educacao": 7448399,
+    "cultura": 0,
+    "acao_social": 921560,
+    "total": 9273119
+   }
+  },
+  {
+   "key": "moncao",
+   "name": "Monção",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3223096,
+    "cultura": 0,
+    "acao_social": 210172,
+    "total": 3433268
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3312694,
+    "cultura": 0,
+    "acao_social": 215180,
+    "total": 3527874
+   }
+  },
+  {
+   "key": "monchique",
+   "name": "Monchique",
+   "y2026": {
+    "saude": 196340,
+    "educacao": 989558,
+    "cultura": 0,
+    "acao_social": 69465,
+    "total": 1255363
+   },
+   "y2027": {
+    "saude": 201721,
+    "educacao": 1016809,
+    "cultura": 0,
+    "acao_social": 71236,
+    "total": 1289766
+   }
+  },
+  {
+   "key": "mondim de basto",
+   "name": "Mondim de Basto",
+   "y2026": {
+    "saude": 221161,
+    "educacao": 857824,
+    "cultura": 0,
+    "acao_social": 193818,
+    "total": 1272803
+   },
+   "y2027": {
+    "saude": 227016,
+    "educacao": 880981,
+    "cultura": 0,
+    "acao_social": 198449,
+    "total": 1306446
+   }
+  },
+  {
+   "key": "monforte",
+   "name": "Monforte",
+   "y2026": {
+    "saude": 0,
+    "educacao": 765030,
+    "cultura": 1325,
+    "acao_social": 115279,
+    "total": 881634
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 784284,
+    "cultura": 1355,
+    "acao_social": 118104,
+    "total": 903743
+   }
+  },
+  {
+   "key": "montalegre",
+   "name": "Montalegre",
+   "y2026": {
+    "saude": 704196,
+    "educacao": 2738729,
+    "cultura": 0,
+    "acao_social": 132178,
+    "total": 3575103
+   },
+   "y2027": {
+    "saude": 722386,
+    "educacao": 2816774,
+    "cultura": 0,
+    "acao_social": 135392,
+    "total": 3674552
+   }
+  },
+  {
+   "key": "montemor-o-novo",
+   "name": "Montemor-o-Novo",
+   "y2026": {
+    "saude": 545536,
+    "educacao": 1770919,
+    "cultura": 0,
+    "acao_social": 221600,
+    "total": 2538055
+   },
+   "y2027": {
+    "saude": 559782,
+    "educacao": 1811196,
+    "cultura": 0,
+    "acao_social": 226923,
+    "total": 2597901
+   }
+  },
+  {
+   "key": "montemor-o-velho",
+   "name": "Montemor-o-Velho",
+   "y2026": {
+    "saude": 389053,
+    "educacao": 2251944,
+    "cultura": 0,
+    "acao_social": 151699,
+    "total": 2792696
+   },
+   "y2027": {
+    "saude": 398958,
+    "educacao": 2301233,
+    "cultura": 0,
+    "acao_social": 155362,
+    "total": 2855553
+   }
+  },
+  {
+   "key": "montijo",
+   "name": "Montijo",
+   "y2026": {
+    "saude": 544064,
+    "educacao": 5559028,
+    "cultura": 0,
+    "acao_social": 541355,
+    "total": 6644447
+   },
+   "y2027": {
+    "saude": 558386,
+    "educacao": 5692107,
+    "cultura": 0,
+    "acao_social": 554204,
+    "total": 6804697
+   }
+  },
+  {
+   "key": "mora",
+   "name": "Mora",
+   "y2026": {
+    "saude": 184785,
+    "educacao": 699697,
+    "cultura": 0,
+    "acao_social": 95378,
+    "total": 979860
+   },
+   "y2027": {
+    "saude": 189704,
+    "educacao": 720632,
+    "cultura": 0,
+    "acao_social": 97746,
+    "total": 1008082
+   }
+  },
+  {
+   "key": "mortagua",
+   "name": "Mortágua",
+   "y2026": {
+    "saude": 281896,
+    "educacao": 1561119,
+    "cultura": 0,
+    "acao_social": 138009,
+    "total": 1981024
+   },
+   "y2027": {
+    "saude": 289733,
+    "educacao": 1604508,
+    "cultura": 0,
+    "acao_social": 141401,
+    "total": 2035642
+   }
+  },
+  {
+   "key": "moura",
+   "name": "Moura",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2035209,
+    "cultura": 0,
+    "acao_social": 331492,
+    "total": 2366701
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2108796,
+    "cultura": 0,
+    "acao_social": 339892,
+    "total": 2448688
+   }
+  },
+  {
+   "key": "mourao",
+   "name": "Mourão",
+   "y2026": {
+    "saude": 148203,
+    "educacao": 1183652,
+    "cultura": 0,
+    "acao_social": 130112,
+    "total": 1461967
+   },
+   "y2027": {
+    "saude": 152240,
+    "educacao": 1213294,
+    "cultura": 0,
+    "acao_social": 133278,
+    "total": 1498812
+   }
+  },
+  {
+   "key": "murca",
+   "name": "Murça",
+   "y2026": {
+    "saude": 257137,
+    "educacao": 986303,
+    "cultura": 0,
+    "acao_social": 146205,
+    "total": 1389645
+   },
+   "y2027": {
+    "saude": 264024,
+    "educacao": 1013005,
+    "cultura": 0,
+    "acao_social": 149829,
+    "total": 1426858
+   }
+  },
+  {
+   "key": "murtosa",
+   "name": "Murtosa",
+   "y2026": {
+    "saude": 239020,
+    "educacao": 1388179,
+    "cultura": 0,
+    "acao_social": 159783,
+    "total": 1786982
+   },
+   "y2027": {
+    "saude": 245426,
+    "educacao": 1426759,
+    "cultura": 0,
+    "acao_social": 163632,
+    "total": 1835817
+   }
+  },
+  {
+   "key": "nazare",
+   "name": "Nazaré",
+   "y2026": {
+    "saude": 309616,
+    "educacao": 1147495,
+    "cultura": 114293,
+    "acao_social": 97692,
+    "total": 1669096
+   },
+   "y2027": {
+    "saude": 317454,
+    "educacao": 1161084,
+    "cultura": 133798,
+    "acao_social": 100113,
+    "total": 1712449
+   }
+  },
+  {
+   "key": "nelas",
+   "name": "Nelas",
+   "y2026": {
+    "saude": 319111,
+    "educacao": 2136324,
+    "cultura": 0,
+    "acao_social": 205543,
+    "total": 2660978
+   },
+   "y2027": {
+    "saude": 327211,
+    "educacao": 2189805,
+    "cultura": 0,
+    "acao_social": 210444,
+    "total": 2727460
+   }
+  },
+  {
+   "key": "nisa",
+   "name": "Nisa",
+   "y2026": {
+    "saude": 0,
+    "educacao": 730565,
+    "cultura": 553,
+    "acao_social": 162337,
+    "total": 893455
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 750464,
+    "cultura": 566,
+    "acao_social": 166244,
+    "total": 917274
+   }
+  },
+  {
+   "key": "obidos",
+   "name": "Óbidos",
+   "y2026": {
+    "saude": 303708,
+    "educacao": 2009178,
+    "cultura": 0,
+    "acao_social": 142362,
+    "total": 2455248
+   },
+   "y2027": {
+    "saude": 311775,
+    "educacao": 2074572,
+    "cultura": 0,
+    "acao_social": 145810,
+    "total": 2532157
+   }
+  },
+  {
+   "key": "odemira",
+   "name": "Odemira",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3685634,
+    "cultura": 0,
+    "acao_social": 394046,
+    "total": 4079680
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3773065,
+    "cultura": 0,
+    "acao_social": 403798,
+    "total": 4176863
+   }
+  },
+  {
+   "key": "odivelas",
+   "name": "Odivelas",
+   "y2026": {
+    "saude": 1788024,
+    "educacao": 16987468,
+    "cultura": 0,
+    "acao_social": 903108,
+    "total": 19678600
+   },
+   "y2027": {
+    "saude": 1886715,
+    "educacao": 17463303,
+    "cultura": 0,
+    "acao_social": 926122,
+    "total": 20276140
+   }
+  },
+  {
+   "key": "oeiras",
+   "name": "Oeiras",
+   "y2026": {
+    "saude": 2523680,
+    "educacao": 17895103,
+    "cultura": 0,
+    "acao_social": 797308,
+    "total": 21216091
+   },
+   "y2027": {
+    "saude": 2584782,
+    "educacao": 18427963,
+    "cultura": 0,
+    "acao_social": 815819,
+    "total": 21828564
+   }
+  },
+  {
+   "key": "oleiros",
+   "name": "Oleiros",
+   "y2026": {
+    "saude": 0,
+    "educacao": 719842,
+    "cultura": 0,
+    "acao_social": 133355,
+    "total": 853197
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 741888,
+    "cultura": 0,
+    "acao_social": 136596,
+    "total": 878484
+   }
+  },
+  {
+   "key": "olhao",
+   "name": "Olhão",
+   "y2026": {
+    "saude": 666198,
+    "educacao": 9152752,
+    "cultura": 0,
+    "acao_social": 556789,
+    "total": 10375739
+   },
+   "y2027": {
+    "saude": 683779,
+    "educacao": 9467941,
+    "cultura": 0,
+    "acao_social": 570931,
+    "total": 10722651
+   }
+  },
+  {
+   "key": "oliveira de azemeis",
+   "name": "Oliveira de Azeméis",
+   "y2026": {
+    "saude": 954743,
+    "educacao": 8190611,
+    "cultura": 0,
+    "acao_social": 535055,
+    "total": 9680409
+   },
+   "y2027": {
+    "saude": 978929,
+    "educacao": 8428215,
+    "cultura": 0,
+    "acao_social": 548484,
+    "total": 9955628
+   }
+  },
+  {
+   "key": "oliveira de frades",
+   "name": "Oliveira de Frades",
+   "y2026": {
+    "saude": 245586,
+    "educacao": 1289943,
+    "cultura": 0,
+    "acao_social": 136924,
+    "total": 1672453
+   },
+   "y2027": {
+    "saude": 264349,
+    "educacao": 1328891,
+    "cultura": 0,
+    "acao_social": 140247,
+    "total": 1733487
+   }
+  },
+  {
+   "key": "oliveira do bairro",
+   "name": "Oliveira do Bairro",
+   "y2026": {
+    "saude": 413035,
+    "educacao": 2940859,
+    "cultura": 0,
+    "acao_social": 245405,
+    "total": 3599299
+   },
+   "y2027": {
+    "saude": 424382,
+    "educacao": 2983623,
+    "cultura": 0,
+    "acao_social": 251224,
+    "total": 3659229
+   }
+  },
+  {
+   "key": "oliveira do hospital",
+   "name": "Oliveira do Hospital",
+   "y2026": {
+    "saude": 387177,
+    "educacao": 2970587,
+    "cultura": 0,
+    "acao_social": 232521,
+    "total": 3590285
+   },
+   "y2027": {
+    "saude": 397898,
+    "educacao": 3045943,
+    "cultura": 0,
+    "acao_social": 238043,
+    "total": 3681884
+   }
+  },
+  {
+   "key": "ourem",
+   "name": "Ourém",
+   "y2026": {
+    "saude": 735312,
+    "educacao": 4775462,
+    "cultura": 0,
+    "acao_social": 386032,
+    "total": 5896806
+   },
+   "y2027": {
+    "saude": 754802,
+    "educacao": 4891717,
+    "cultura": 0,
+    "acao_social": 395560,
+    "total": 6042079
+   }
+  },
+  {
+   "key": "ourique",
+   "name": "Ourique",
+   "y2026": {
+    "saude": 0,
+    "educacao": 986534,
+    "cultura": 746,
+    "acao_social": 261047,
+    "total": 1248327
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1013588,
+    "cultura": 763,
+    "acao_social": 267476,
+    "total": 1281827
+   }
+  },
+  {
+   "key": "ovar",
+   "name": "Ovar",
+   "y2026": {
+    "saude": 899026,
+    "educacao": 5609998,
+    "cultura": 0,
+    "acao_social": 563632,
+    "total": 7072656
+   },
+   "y2027": {
+    "saude": 921124,
+    "educacao": 5698666,
+    "cultura": 0,
+    "acao_social": 577078,
+    "total": 7196868
+   }
+  },
+  {
+   "key": "pacos de ferreira",
+   "name": "Paços de Ferreira",
+   "y2026": {
+    "saude": 643282,
+    "educacao": 8362987,
+    "cultura": 0,
+    "acao_social": 491703,
+    "total": 9497972
+   },
+   "y2027": {
+    "saude": 660245,
+    "educacao": 8596881,
+    "cultura": 0,
+    "acao_social": 503275,
+    "total": 9760401
+   }
+  },
+  {
+   "key": "palmela",
+   "name": "Palmela",
+   "y2026": {
+    "saude": 968475,
+    "educacao": 6248209,
+    "cultura": 0,
+    "acao_social": 627082,
+    "total": 7843766
+   },
+   "y2027": {
+    "saude": 993075,
+    "educacao": 6466921,
+    "cultura": 0,
+    "acao_social": 642781,
+    "total": 8102777
+   }
+  },
+  {
+   "key": "pampilhosa da serra",
+   "name": "Pampilhosa da Serra",
+   "y2026": {
+    "saude": 245352,
+    "educacao": 588395,
+    "cultura": 0,
+    "acao_social": 50736,
+    "total": 884483
+   },
+   "y2027": {
+    "saude": 252106,
+    "educacao": 595567,
+    "cultura": 0,
+    "acao_social": 52077,
+    "total": 899750
+   }
+  },
+  {
+   "key": "paredes",
+   "name": "Paredes",
+   "y2026": {
+    "saude": 1483009,
+    "educacao": 9509520,
+    "cultura": 0,
+    "acao_social": 767239,
+    "total": 11759768
+   },
+   "y2027": {
+    "saude": 1520145,
+    "educacao": 9740547,
+    "cultura": 0,
+    "acao_social": 785059,
+    "total": 12045751
+   }
+  },
+  {
+   "key": "paredes de coura",
+   "name": "Paredes de Coura",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1158760,
+    "cultura": 0,
+    "acao_social": 178062,
+    "total": 1336822
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1184408,
+    "cultura": 0,
+    "acao_social": 182331,
+    "total": 1366739
+   }
+  },
+  {
+   "key": "pedrogao grande",
+   "name": "Pedrógão Grande",
+   "y2026": {
+    "saude": 167512,
+    "educacao": 534688,
+    "cultura": 0,
+    "acao_social": 180723,
+    "total": 882923
+   },
+   "y2027": {
+    "saude": 172080,
+    "educacao": 549334,
+    "cultura": 0,
+    "acao_social": 185151,
+    "total": 906565
+   }
+  },
+  {
+   "key": "penacova",
+   "name": "Penacova",
+   "y2026": {
+    "saude": 380843,
+    "educacao": 1635034,
+    "cultura": 0,
+    "acao_social": 137083,
+    "total": 2152960
+   },
+   "y2027": {
+    "saude": 390915,
+    "educacao": 1656131,
+    "cultura": 0,
+    "acao_social": 140410,
+    "total": 2187456
+   }
+  },
+  {
+   "key": "penafiel",
+   "name": "Penafiel",
+   "y2026": {
+    "saude": 1392349,
+    "educacao": 8164093,
+    "cultura": 0,
+    "acao_social": 546883,
+    "total": 10103325
+   },
+   "y2027": {
+    "saude": 1427409,
+    "educacao": 8334124,
+    "cultura": 0,
+    "acao_social": 559967,
+    "total": 10321500
+   }
+  },
+  {
+   "key": "penalva do castelo",
+   "name": "Penalva do Castelo",
+   "y2026": {
+    "saude": 201152,
+    "educacao": 1234115,
+    "cultura": 0,
+    "acao_social": 129769,
+    "total": 1565036
+   },
+   "y2027": {
+    "saude": 206618,
+    "educacao": 1266529,
+    "cultura": 0,
+    "acao_social": 132928,
+    "total": 1606075
+   }
+  },
+  {
+   "key": "penamacor",
+   "name": "Penamacor",
+   "y2026": {
+    "saude": 0,
+    "educacao": 696213,
+    "cultura": 0,
+    "acao_social": 133163,
+    "total": 829376
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 716017,
+    "cultura": 0,
+    "acao_social": 136399,
+    "total": 852416
+   }
+  },
+  {
+   "key": "penedono",
+   "name": "Penedono",
+   "y2026": {
+    "saude": 198742,
+    "educacao": 642197,
+    "cultura": 0,
+    "acao_social": 146196,
+    "total": 987135
+   },
+   "y2027": {
+    "saude": 203842,
+    "educacao": 659645,
+    "cultura": 0,
+    "acao_social": 149763,
+    "total": 1013250
+   }
+  },
+  {
+   "key": "penela",
+   "name": "Penela",
+   "y2026": {
+    "saude": 227391,
+    "educacao": 707225,
+    "cultura": 0,
+    "acao_social": 52415,
+    "total": 987031
+   },
+   "y2027": {
+    "saude": 233721,
+    "educacao": 731362,
+    "cultura": 0,
+    "acao_social": 53794,
+    "total": 1018877
+   }
+  },
+  {
+   "key": "peniche",
+   "name": "Peniche",
+   "y2026": {
+    "saude": 418474,
+    "educacao": 3653994,
+    "cultura": 0,
+    "acao_social": 215287,
+    "total": 4287755
+   },
+   "y2027": {
+    "saude": 429303,
+    "educacao": 3778885,
+    "cultura": 0,
+    "acao_social": 220413,
+    "total": 4428601
+   }
+  },
+  {
+   "key": "peso da regua",
+   "name": "Peso da Régua",
+   "y2026": {
+    "saude": 515681,
+    "educacao": 2868978,
+    "cultura": 0,
+    "acao_social": 424720,
+    "total": 3809379
+   },
+   "y2027": {
+    "saude": 529715,
+    "educacao": 2958553,
+    "cultura": 0,
+    "acao_social": 434662,
+    "total": 3922930
+   }
+  },
+  {
+   "key": "pinhel",
+   "name": "Pinhel",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1496674,
+    "cultura": 0,
+    "acao_social": 208712,
+    "total": 1705386
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1545063,
+    "cultura": 0,
+    "acao_social": 213686,
+    "total": 1758749
+   }
+  },
+  {
+   "key": "pombal",
+   "name": "Pombal",
+   "y2026": {
+    "saude": 769038,
+    "educacao": 4600264,
+    "cultura": 0,
+    "acao_social": 281332,
+    "total": 5650634
+   },
+   "y2027": {
+    "saude": 788848,
+    "educacao": 4695638,
+    "cultura": 0,
+    "acao_social": 288136,
+    "total": 5772622
+   }
+  },
+  {
+   "key": "ponte da barca",
+   "name": "Ponte da Barca",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2859760,
+    "cultura": 0,
+    "acao_social": 218257,
+    "total": 3078017
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2939902,
+    "cultura": 0,
+    "acao_social": 223451,
+    "total": 3163353
+   }
+  },
+  {
+   "key": "ponte de lima",
+   "name": "Ponte de Lima",
+   "y2026": {
+    "saude": 0,
+    "educacao": 7276867,
+    "cultura": 0,
+    "acao_social": 368604,
+    "total": 7645471
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 7454616,
+    "cultura": 0,
+    "acao_social": 377256,
+    "total": 7831872
+   }
+  },
+  {
+   "key": "ponte de sor",
+   "name": "Ponte de Sor",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2871025,
+    "cultura": 0,
+    "acao_social": 294548,
+    "total": 3165573
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2949610,
+    "cultura": 0,
+    "acao_social": 301506,
+    "total": 3251116
+   }
+  },
+  {
+   "key": "portalegre",
+   "name": "Portalegre",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3475328,
+    "cultura": 0,
+    "acao_social": 290276,
+    "total": 3765604
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3547758,
+    "cultura": 0,
+    "acao_social": 297127,
+    "total": 3844885
+   }
+  },
+  {
+   "key": "portel",
+   "name": "Portel",
+   "y2026": {
+    "saude": 239573,
+    "educacao": 962724,
+    "cultura": 0,
+    "acao_social": 81216,
+    "total": 1283513
+   },
+   "y2027": {
+    "saude": 245970,
+    "educacao": 986769,
+    "cultura": 0,
+    "acao_social": 83258,
+    "total": 1315997
+   }
+  },
+  {
+   "key": "portimao",
+   "name": "Portimão",
+   "y2026": {
+    "saude": 975812,
+    "educacao": 7772158,
+    "cultura": 0,
+    "acao_social": 621116,
+    "total": 9369086
+   },
+   "y2027": {
+    "saude": 1001224,
+    "educacao": 7967942,
+    "cultura": 0,
+    "acao_social": 636412,
+    "total": 9605578
+   }
+  },
+  {
+   "key": "porto",
+   "name": "Porto",
+   "y2026": {
+    "saude": 5909141,
+    "educacao": 22800158,
+    "cultura": 0,
+    "acao_social": 2675715,
+    "total": 31385014
+   },
+   "y2027": {
+    "saude": 6053990,
+    "educacao": 23500284,
+    "cultura": 0,
+    "acao_social": 2742131,
+    "total": 32296405
+   }
+  },
+  {
+   "key": "porto de mos",
+   "name": "Porto de Mós",
+   "y2026": {
+    "saude": 463374,
+    "educacao": 3648501,
+    "cultura": 0,
+    "acao_social": 278220,
+    "total": 4390095
+   },
+   "y2027": {
+    "saude": 475835,
+    "educacao": 3746850,
+    "cultura": 0,
+    "acao_social": 285066,
+    "total": 4507751
+   }
+  },
+  {
+   "key": "povoa de lanhoso",
+   "name": "Póvoa de Lanhoso",
+   "y2026": {
+    "saude": 324005,
+    "educacao": 2640168,
+    "cultura": 0,
+    "acao_social": 165866,
+    "total": 3130039
+   },
+   "y2027": {
+    "saude": 332601,
+    "educacao": 2666341,
+    "cultura": 0,
+    "acao_social": 169854,
+    "total": 3168796
+   }
+  },
+  {
+   "key": "povoa de varzim",
+   "name": "Póvoa de Varzim",
+   "y2026": {
+    "saude": 917060,
+    "educacao": 7998747,
+    "cultura": 0,
+    "acao_social": 398190,
+    "total": 9313997
+   },
+   "y2027": {
+    "saude": 939957,
+    "educacao": 8256143,
+    "cultura": 0,
+    "acao_social": 407744,
+    "total": 9603844
+   }
+  },
+  {
+   "key": "proenca-a-nova",
+   "name": "Proença-a-Nova",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1043880,
+    "cultura": 0,
+    "acao_social": 136201,
+    "total": 1180081
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1072593,
+    "cultura": 0,
+    "acao_social": 139507,
+    "total": 1212100
+   }
+  },
+  {
+   "key": "redondo",
+   "name": "Redondo",
+   "y2026": {
+    "saude": 209399,
+    "educacao": 837086,
+    "cultura": 0,
+    "acao_social": 84500,
+    "total": 1130985
+   },
+   "y2027": {
+    "saude": 215093,
+    "educacao": 852178,
+    "cultura": 0,
+    "acao_social": 86617,
+    "total": 1153888
+   }
+  },
+  {
+   "key": "reguengos de monsaraz",
+   "name": "Reguengos de Monsaraz",
+   "y2026": {
+    "saude": 331017,
+    "educacao": 1936103,
+    "cultura": 0,
+    "acao_social": 93691,
+    "total": 2360811
+   },
+   "y2027": {
+    "saude": 339521,
+    "educacao": 1989152,
+    "cultura": 0,
+    "acao_social": 96019,
+    "total": 2424692
+   }
+  },
+  {
+   "key": "resende",
+   "name": "Resende",
+   "y2026": {
+    "saude": 434062,
+    "educacao": 2740557,
+    "cultura": 0,
+    "acao_social": 322276,
+    "total": 3496895
+   },
+   "y2027": {
+    "saude": 445260,
+    "educacao": 2816939,
+    "cultura": 0,
+    "acao_social": 330176,
+    "total": 3592375
+   }
+  },
+  {
+   "key": "ribeira de pena",
+   "name": "Ribeira de Pena",
+   "y2026": {
+    "saude": 505100,
+    "educacao": 1111118,
+    "cultura": 0,
+    "acao_social": 196111,
+    "total": 1812329
+   },
+   "y2027": {
+    "saude": 518669,
+    "educacao": 1141728,
+    "cultura": 0,
+    "acao_social": 200795,
+    "total": 1861192
+   }
+  },
+  {
+   "key": "rio maior",
+   "name": "Rio Maior",
+   "y2026": {
+    "saude": 418264,
+    "educacao": 2912178,
+    "cultura": 0,
+    "acao_social": 213745,
+    "total": 3544187
+   },
+   "y2027": {
+    "saude": 429158,
+    "educacao": 2993340,
+    "cultura": 0,
+    "acao_social": 218835,
+    "total": 3641333
+   }
+  },
+  {
+   "key": "sabrosa",
+   "name": "Sabrosa",
+   "y2026": {
+    "saude": 233484,
+    "educacao": 782001,
+    "cultura": 0,
+    "acao_social": 215863,
+    "total": 1231348
+   },
+   "y2027": {
+    "saude": 239738,
+    "educacao": 803002,
+    "cultura": 0,
+    "acao_social": 221001,
+    "total": 1263741
+   }
+  },
+  {
+   "key": "sabugal",
+   "name": "Sabugal",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1256664,
+    "cultura": 0,
+    "acao_social": 141013,
+    "total": 1397677
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1293881,
+    "cultura": 0,
+    "acao_social": 144430,
+    "total": 1438311
+   }
+  },
+  {
+   "key": "salvaterra de magos",
+   "name": "Salvaterra de Magos",
+   "y2026": {
+    "saude": 467293,
+    "educacao": 1948736,
+    "cultura": 0,
+    "acao_social": 238787,
+    "total": 2654816
+   },
+   "y2027": {
+    "saude": 479703,
+    "educacao": 2021316,
+    "cultura": 0,
+    "acao_social": 244491,
+    "total": 2745510
+   }
+  },
+  {
+   "key": "santa comba dao",
+   "name": "Santa Comba Dão",
+   "y2026": {
+    "saude": 278073,
+    "educacao": 1332717,
+    "cultura": 0,
+    "acao_social": 236376,
+    "total": 1847166
+   },
+   "y2027": {
+    "saude": 285427,
+    "educacao": 1366116,
+    "cultura": 0,
+    "acao_social": 242274,
+    "total": 1893817
+   }
+  },
+  {
+   "key": "santa maria da feira",
+   "name": "Santa Maria da Feira",
+   "y2026": {
+    "saude": 3415815,
+    "educacao": 12282422,
+    "cultura": 0,
+    "acao_social": 953833,
+    "total": 16652070
+   },
+   "y2027": {
+    "saude": 3497020,
+    "educacao": 12496336,
+    "cultura": 0,
+    "acao_social": 975945,
+    "total": 16969301
+   }
+  },
+  {
+   "key": "santa marta de penaguiao",
+   "name": "Santa Marta de Penaguião",
+   "y2026": {
+    "saude": 311156,
+    "educacao": 705590,
+    "cultura": 0,
+    "acao_social": 156219,
+    "total": 1172965
+   },
+   "y2027": {
+    "saude": 319555,
+    "educacao": 723180,
+    "cultura": 0,
+    "acao_social": 159986,
+    "total": 1202721
+   }
+  },
+  {
+   "key": "santarem",
+   "name": "Santarém",
+   "y2026": {
+    "saude": 1297492,
+    "educacao": 9667589,
+    "cultura": 12103,
+    "acao_social": 733995,
+    "total": 11711179
+   },
+   "y2027": {
+    "saude": 1330705,
+    "educacao": 9984549,
+    "cultura": 12465,
+    "acao_social": 751051,
+    "total": 12078770
+   }
+  },
+  {
+   "key": "santiago do cacem",
+   "name": "Santiago do Cacém",
+   "y2026": {
+    "saude": 0,
+    "educacao": 4244993,
+    "cultura": 0,
+    "acao_social": 216986,
+    "total": 4461979
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 4354695,
+    "cultura": 0,
+    "acao_social": 222151,
+    "total": 4576846
+   }
+  },
+  {
+   "key": "santo tirso",
+   "name": "Santo Tirso",
+   "y2026": {
+    "saude": 1114111,
+    "educacao": 7679354,
+    "cultura": 0,
+    "acao_social": 381780,
+    "total": 9175245
+   },
+   "y2027": {
+    "saude": 1141620,
+    "educacao": 7972047,
+    "cultura": 0,
+    "acao_social": 390746,
+    "total": 9504413
+   }
+  },
+  {
+   "key": "sao bras de alportel",
+   "name": "São Brás de Alportel",
+   "y2026": {
+    "saude": 212092,
+    "educacao": 1602387,
+    "cultura": 0,
+    "acao_social": 128955,
+    "total": 1943434
+   },
+   "y2027": {
+    "saude": 356844,
+    "educacao": 1637000,
+    "cultura": 0,
+    "acao_social": 132095,
+    "total": 2125939
+   }
+  },
+  {
+   "key": "sao joao da madeira",
+   "name": "São João da Madeira",
+   "y2026": {
+    "saude": 389414,
+    "educacao": 4494828,
+    "cultura": 0,
+    "acao_social": 325485,
+    "total": 5209727
+   },
+   "y2027": {
+    "saude": 399202,
+    "educacao": 4612694,
+    "cultura": 0,
+    "acao_social": 333346,
+    "total": 5345242
+   }
+  },
+  {
+   "key": "sao joao da pesqueira",
+   "name": "São João da Pesqueira",
+   "y2026": {
+    "saude": 295037,
+    "educacao": 1101544,
+    "cultura": 0,
+    "acao_social": 178440,
+    "total": 1575021
+   },
+   "y2027": {
+    "saude": 302876,
+    "educacao": 1129299,
+    "cultura": 0,
+    "acao_social": 182718,
+    "total": 1614893
+   }
+  },
+  {
+   "key": "sao pedro do sul",
+   "name": "São Pedro do Sul",
+   "y2026": {
+    "saude": 537483,
+    "educacao": 2211000,
+    "cultura": 0,
+    "acao_social": 146522,
+    "total": 2895005
+   },
+   "y2027": {
+    "saude": 551053,
+    "educacao": 2268400,
+    "cultura": 0,
+    "acao_social": 150066,
+    "total": 2969519
+   }
+  },
+  {
+   "key": "sardoal",
+   "name": "Sardoal",
+   "y2026": {
+    "saude": 230517,
+    "educacao": 883871,
+    "cultura": 0,
+    "acao_social": 76573,
+    "total": 1190961
+   },
+   "y2027": {
+    "saude": 236294,
+    "educacao": 910734,
+    "cultura": 0,
+    "acao_social": 78508,
+    "total": 1225536
+   }
+  },
+  {
+   "key": "satao",
+   "name": "Sátão",
+   "y2026": {
+    "saude": 270791,
+    "educacao": 2151510,
+    "cultura": 0,
+    "acao_social": 137343,
+    "total": 2559644
+   },
+   "y2027": {
+    "saude": 277993,
+    "educacao": 2214447,
+    "cultura": 0,
+    "acao_social": 140697,
+    "total": 2633137
+   }
+  },
+  {
+   "key": "seia",
+   "name": "Seia",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3028573,
+    "cultura": 0,
+    "acao_social": 292841,
+    "total": 3321414
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3123601,
+    "cultura": 0,
+    "acao_social": 299751,
+    "total": 3423352
+   }
+  },
+  {
+   "key": "seixal",
+   "name": "Seixal",
+   "y2026": {
+    "saude": 1960560,
+    "educacao": 15063852,
+    "cultura": 0,
+    "acao_social": 1745869,
+    "total": 18770281
+   },
+   "y2027": {
+    "saude": 2010089,
+    "educacao": 15532326,
+    "cultura": 0,
+    "acao_social": 1787398,
+    "total": 19329813
+   }
+  },
+  {
+   "key": "sernancelhe",
+   "name": "Sernancelhe",
+   "y2026": {
+    "saude": 298425,
+    "educacao": 622220,
+    "cultura": 0,
+    "acao_social": 166878,
+    "total": 1087523
+   },
+   "y2027": {
+    "saude": 306127,
+    "educacao": 638845,
+    "cultura": 0,
+    "acao_social": 170890,
+    "total": 1115862
+   }
+  },
+  {
+   "key": "serpa",
+   "name": "Serpa",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3327939,
+    "cultura": 0,
+    "acao_social": 357189,
+    "total": 3685128
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3437602,
+    "cultura": 0,
+    "acao_social": 366419,
+    "total": 3804021
+   }
+  },
+  {
+   "key": "serta",
+   "name": "Sertã",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1928650,
+    "cultura": 0,
+    "acao_social": 155916,
+    "total": 2084566
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2012662,
+    "cultura": 0,
+    "acao_social": 159793,
+    "total": 2172455
+   }
+  },
+  {
+   "key": "sesimbra",
+   "name": "Sesimbra",
+   "y2026": {
+    "saude": 726528,
+    "educacao": 6180172,
+    "cultura": 0,
+    "acao_social": 539342,
+    "total": 7446042
+   },
+   "y2027": {
+    "saude": 744931,
+    "educacao": 6366119,
+    "cultura": 0,
+    "acao_social": 553062,
+    "total": 7664112
+   }
+  },
+  {
+   "key": "setubal",
+   "name": "Setúbal",
+   "y2026": {
+    "saude": 1612778,
+    "educacao": 11046751,
+    "cultura": 0,
+    "acao_social": 1882473,
+    "total": 14542002
+   },
+   "y2027": {
+    "saude": 1653513,
+    "educacao": 11316290,
+    "cultura": 0,
+    "acao_social": 1926067,
+    "total": 14895870
+   }
+  },
+  {
+   "key": "sever do vouga",
+   "name": "Sever do Vouga",
+   "y2026": {
+    "saude": 250347,
+    "educacao": 1425157,
+    "cultura": 0,
+    "acao_social": 154210,
+    "total": 1829714
+   },
+   "y2027": {
+    "saude": 256822,
+    "educacao": 1459358,
+    "cultura": 0,
+    "acao_social": 157931,
+    "total": 1874111
+   }
+  },
+  {
+   "key": "silves",
+   "name": "Silves",
+   "y2026": {
+    "saude": 568827,
+    "educacao": 5980606,
+    "cultura": 0,
+    "acao_social": 250494,
+    "total": 6799927
+   },
+   "y2027": {
+    "saude": 583936,
+    "educacao": 6158155,
+    "cultura": 0,
+    "acao_social": 256498,
+    "total": 6998589
+   }
+  },
+  {
+   "key": "sines",
+   "name": "Sines",
+   "y2026": {
+    "saude": 0,
+    "educacao": 3776352,
+    "cultura": 0,
+    "acao_social": 138536,
+    "total": 3914888
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 3871006,
+    "cultura": 0,
+    "acao_social": 141896,
+    "total": 4012902
+   }
+  },
+  {
+   "key": "sintra",
+   "name": "Sintra",
+   "y2026": {
+    "saude": 4833128,
+    "educacao": 37677509,
+    "cultura": 0,
+    "acao_social": 2169725,
+    "total": 44680362
+   },
+   "y2027": {
+    "saude": 4948784,
+    "educacao": 38781734,
+    "cultura": 0,
+    "acao_social": 2226926,
+    "total": 45957444
+   }
+  },
+  {
+   "key": "sobral de monte agraco",
+   "name": "Sobral de Monte Agraço",
+   "y2026": {
+    "saude": 310448,
+    "educacao": 1191852,
+    "cultura": 0,
+    "acao_social": 76176,
+    "total": 1578476
+   },
+   "y2027": {
+    "saude": 318308,
+    "educacao": 1216018,
+    "cultura": 0,
+    "acao_social": 78137,
+    "total": 1612463
+   }
+  },
+  {
+   "key": "soure",
+   "name": "Soure",
+   "y2026": {
+    "saude": 384836,
+    "educacao": 1448902,
+    "cultura": 0,
+    "acao_social": 157680,
+    "total": 1991418
+   },
+   "y2027": {
+    "saude": 394648,
+    "educacao": 1501919,
+    "cultura": 0,
+    "acao_social": 161541,
+    "total": 2058108
+   }
+  },
+  {
+   "key": "sousel",
+   "name": "Sousel",
+   "y2026": {
+    "saude": 0,
+    "educacao": 875099,
+    "cultura": 0,
+    "acao_social": 121606,
+    "total": 996705
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 896668,
+    "cultura": 0,
+    "acao_social": 124577,
+    "total": 1021245
+   }
+  },
+  {
+   "key": "tabua",
+   "name": "Tábua",
+   "y2026": {
+    "saude": 242821,
+    "educacao": 1688475,
+    "cultura": 0,
+    "acao_social": 150822,
+    "total": 2082118
+   },
+   "y2027": {
+    "saude": 249571,
+    "educacao": 1741200,
+    "cultura": 0,
+    "acao_social": 154465,
+    "total": 2145236
+   }
+  },
+  {
+   "key": "tabuaco",
+   "name": "Tabuaço",
+   "y2026": {
+    "saude": 209357,
+    "educacao": 725959,
+    "cultura": 0,
+    "acao_social": 162986,
+    "total": 1098302
+   },
+   "y2027": {
+    "saude": 214671,
+    "educacao": 943914,
+    "cultura": 0,
+    "acao_social": 166908,
+    "total": 1325493
+   }
+  },
+  {
+   "key": "tarouca",
+   "name": "Tarouca",
+   "y2026": {
+    "saude": 269963,
+    "educacao": 1650789,
+    "cultura": 0,
+    "acao_social": 154942,
+    "total": 2075694
+   },
+   "y2027": {
+    "saude": 276790,
+    "educacao": 1697573,
+    "cultura": 0,
+    "acao_social": 158679,
+    "total": 2133042
+   }
+  },
+  {
+   "key": "tavira",
+   "name": "Tavira",
+   "y2026": {
+    "saude": 656138,
+    "educacao": 2916090,
+    "cultura": 0,
+    "acao_social": 272334,
+    "total": 3844562
+   },
+   "y2027": {
+    "saude": 673025,
+    "educacao": 2990951,
+    "cultura": 0,
+    "acao_social": 278857,
+    "total": 3942833
+   }
+  },
+  {
+   "key": "terras de bouro",
+   "name": "Terras de Bouro",
+   "y2026": {
+    "saude": 230436,
+    "educacao": 1914590,
+    "cultura": 0,
+    "acao_social": 140146,
+    "total": 2285172
+   },
+   "y2027": {
+    "saude": 236714,
+    "educacao": 1968376,
+    "cultura": 0,
+    "acao_social": 143543,
+    "total": 2348633
+   }
+  },
+  {
+   "key": "tomar",
+   "name": "Tomar",
+   "y2026": {
+    "saude": 784642,
+    "educacao": 5082553,
+    "cultura": 0,
+    "acao_social": 474298,
+    "total": 6341493
+   },
+   "y2027": {
+    "saude": 805684,
+    "educacao": 5223246,
+    "cultura": 0,
+    "acao_social": 486108,
+    "total": 6515038
+   }
+  },
+  {
+   "key": "tondela",
+   "name": "Tondela",
+   "y2026": {
+    "saude": 485074,
+    "educacao": 3398056,
+    "cultura": 0,
+    "acao_social": 329373,
+    "total": 4212503
+   },
+   "y2027": {
+    "saude": 498020,
+    "educacao": 3463594,
+    "cultura": 0,
+    "acao_social": 337535,
+    "total": 4299149
+   }
+  },
+  {
+   "key": "torre de moncorvo",
+   "name": "Torre de Moncorvo",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1039883,
+    "cultura": 0,
+    "acao_social": 135780,
+    "total": 1175663
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1044311,
+    "cultura": 0,
+    "acao_social": 139077,
+    "total": 1183388
+   }
+  },
+  {
+   "key": "torres novas",
+   "name": "Torres Novas",
+   "y2026": {
+    "saude": 773450,
+    "educacao": 3837461,
+    "cultura": 0,
+    "acao_social": 254448,
+    "total": 4865359
+   },
+   "y2027": {
+    "saude": 793231,
+    "educacao": 3948162,
+    "cultura": 0,
+    "acao_social": 260474,
+    "total": 5001867
+   }
+  },
+  {
+   "key": "torres vedras",
+   "name": "Torres Vedras",
+   "y2026": {
+    "saude": 1518156,
+    "educacao": 10913371,
+    "cultura": 0,
+    "acao_social": 504423,
+    "total": 12935950
+   },
+   "y2027": {
+    "saude": 1557134,
+    "educacao": 11401682,
+    "cultura": 0,
+    "acao_social": 516315,
+    "total": 13475131
+   }
+  },
+  {
+   "key": "trancoso",
+   "name": "Trancoso",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2021687,
+    "cultura": 0,
+    "acao_social": 155779,
+    "total": 2177466
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2072426,
+    "cultura": 0,
+    "acao_social": 159536,
+    "total": 2231962
+   }
+  },
+  {
+   "key": "trofa",
+   "name": "Trofa",
+   "y2026": {
+    "saude": 562041,
+    "educacao": 5110724,
+    "cultura": 0,
+    "acao_social": 422923,
+    "total": 6095688
+   },
+   "y2027": {
+    "saude": 576169,
+    "educacao": 5250689,
+    "cultura": 0,
+    "acao_social": 433083,
+    "total": 6259941
+   }
+  },
+  {
+   "key": "vagos",
+   "name": "Vagos",
+   "y2026": {
+    "saude": 436903,
+    "educacao": 2783077,
+    "cultura": 0,
+    "acao_social": 210813,
+    "total": 3430793
+   },
+   "y2027": {
+    "saude": 447908,
+    "educacao": 2871329,
+    "cultura": 0,
+    "acao_social": 215836,
+    "total": 3535073
+   }
+  },
+  {
+   "key": "vale de cambra",
+   "name": "Vale de Cambra",
+   "y2026": {
+    "saude": 447062,
+    "educacao": 2173666,
+    "cultura": 0,
+    "acao_social": 244245,
+    "total": 2864973
+   },
+   "y2027": {
+    "saude": 458368,
+    "educacao": 2230487,
+    "cultura": 0,
+    "acao_social": 250036,
+    "total": 2938891
+   }
+  },
+  {
+   "key": "valenca",
+   "name": "Valença",
+   "y2026": {
+    "saude": 0,
+    "educacao": 2196561,
+    "cultura": 0,
+    "acao_social": 161335,
+    "total": 2357896
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 2260889,
+    "cultura": 0,
+    "acao_social": 165219,
+    "total": 2426108
+   }
+  },
+  {
+   "key": "valongo",
+   "name": "Valongo",
+   "y2026": {
+    "saude": 1447378,
+    "educacao": 11947169,
+    "cultura": 0,
+    "acao_social": 900574,
+    "total": 14295121
+   },
+   "y2027": {
+    "saude": 1482918,
+    "educacao": 12254161,
+    "cultura": 0,
+    "acao_social": 921953,
+    "total": 14659032
+   }
+  },
+  {
+   "key": "valpacos",
+   "name": "Valpaços",
+   "y2026": {
+    "saude": 400323,
+    "educacao": 2267362,
+    "cultura": 0,
+    "acao_social": 289579,
+    "total": 2957264
+   },
+   "y2027": {
+    "saude": 411468,
+    "educacao": 2308003,
+    "cultura": 0,
+    "acao_social": 296414,
+    "total": 3015885
+   }
+  },
+  {
+   "key": "vendas novas",
+   "name": "Vendas Novas",
+   "y2026": {
+    "saude": 331448,
+    "educacao": 1499157,
+    "cultura": 0,
+    "acao_social": 203157,
+    "total": 2033762
+   },
+   "y2027": {
+    "saude": 463166,
+    "educacao": 1531658,
+    "cultura": 0,
+    "acao_social": 208003,
+    "total": 2202827
+   }
+  },
+  {
+   "key": "viana do alentejo",
+   "name": "Viana do Alentejo",
+   "y2026": {
+    "saude": 193921,
+    "educacao": 1233623,
+    "cultura": 17091,
+    "acao_social": 108784,
+    "total": 1553419
+   },
+   "y2027": {
+    "saude": 199187,
+    "educacao": 1267491,
+    "cultura": 17585,
+    "acao_social": 111460,
+    "total": 1595723
+   }
+  },
+  {
+   "key": "viana do castelo",
+   "name": "Viana do Castelo",
+   "y2026": {
+    "saude": 0,
+    "educacao": 10361022,
+    "cultura": 0,
+    "acao_social": 705395,
+    "total": 11066417
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 10600596,
+    "cultura": 0,
+    "acao_social": 721792,
+    "total": 11322388
+   }
+  },
+  {
+   "key": "vidigueira",
+   "name": "Vidigueira",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1163252,
+    "cultura": 0,
+    "acao_social": 269427,
+    "total": 1432679
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1199320,
+    "cultura": 0,
+    "acao_social": 276104,
+    "total": 1475424
+   }
+  },
+  {
+   "key": "vieira do minho",
+   "name": "Vieira do Minho",
+   "y2026": {
+    "saude": 388252,
+    "educacao": 1752853,
+    "cultura": 0,
+    "acao_social": 156941,
+    "total": 2298046
+   },
+   "y2027": {
+    "saude": 398616,
+    "educacao": 1797496,
+    "cultura": 0,
+    "acao_social": 160874,
+    "total": 2356986
+   }
+  },
+  {
+   "key": "vila de rei",
+   "name": "Vila de Rei",
+   "y2026": {
+    "saude": 0,
+    "educacao": 642295,
+    "cultura": 0,
+    "acao_social": 49690,
+    "total": 691985
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 658179,
+    "cultura": 0,
+    "acao_social": 51007,
+    "total": 709186
+   }
+  },
+  {
+   "key": "vila do bispo",
+   "name": "Vila do Bispo",
+   "y2026": {
+    "saude": 184771,
+    "educacao": 886069,
+    "cultura": 0,
+    "acao_social": 69724,
+    "total": 1140564
+   },
+   "y2027": {
+    "saude": 189857,
+    "educacao": 958485,
+    "cultura": 0,
+    "acao_social": 71502,
+    "total": 1219844
+   }
+  },
+  {
+   "key": "vila do conde",
+   "name": "Vila do Conde",
+   "y2026": {
+    "saude": 1222365,
+    "educacao": 13151149,
+    "cultura": 0,
+    "acao_social": 699166,
+    "total": 15072680
+   },
+   "y2027": {
+    "saude": 1253501,
+    "educacao": 13515489,
+    "cultura": 0,
+    "acao_social": 716669,
+    "total": 15485659
+   }
+  },
+  {
+   "key": "vila flor",
+   "name": "Vila Flor",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1171642,
+    "cultura": 0,
+    "acao_social": 134791,
+    "total": 1306433
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1201724,
+    "cultura": 0,
+    "acao_social": 138065,
+    "total": 1339789
+   }
+  },
+  {
+   "key": "vila franca de xira",
+   "name": "Vila Franca de Xira",
+   "y2026": {
+    "saude": 2459157,
+    "educacao": 15536101,
+    "cultura": 0,
+    "acao_social": 710714,
+    "total": 18705972
+   },
+   "y2027": {
+    "saude": 2520166,
+    "educacao": 15903993,
+    "cultura": 0,
+    "acao_social": 728769,
+    "total": 19152928
+   }
+  },
+  {
+   "key": "vila nova da barquinha",
+   "name": "Vila Nova da Barquinha",
+   "y2026": {
+    "saude": 310497,
+    "educacao": 1574091,
+    "cultura": 0,
+    "acao_social": 172506,
+    "total": 2057094
+   },
+   "y2027": {
+    "saude": 318230,
+    "educacao": 1619990,
+    "cultura": 0,
+    "acao_social": 176647,
+    "total": 2114867
+   }
+  },
+  {
+   "key": "vila nova de cerveira",
+   "name": "Vila Nova de Cerveira",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1134140,
+    "cultura": 0,
+    "acao_social": 180169,
+    "total": 1314309
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1162629,
+    "cultura": 0,
+    "acao_social": 184487,
+    "total": 1347116
+   }
+  },
+  {
+   "key": "vila nova de famalicao",
+   "name": "Vila Nova de Famalicão",
+   "y2026": {
+    "saude": 1443811,
+    "educacao": 14138359,
+    "cultura": 0,
+    "acao_social": 789492,
+    "total": 16371662
+   },
+   "y2027": {
+    "saude": 1481628,
+    "educacao": 14416101,
+    "cultura": 0,
+    "acao_social": 808374,
+    "total": 16706103
+   }
+  },
+  {
+   "key": "vila nova de foz coa",
+   "name": "Vila Nova de Foz Côa",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1842085,
+    "cultura": 557,
+    "acao_social": 132767,
+    "total": 1975409
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1889563,
+    "cultura": 570,
+    "acao_social": 135994,
+    "total": 2026127
+   }
+  },
+  {
+   "key": "vila nova de gaia",
+   "name": "Vila Nova de Gaia",
+   "y2026": {
+    "saude": 4395407,
+    "educacao": 24768344,
+    "cultura": 0,
+    "acao_social": 2592075,
+    "total": 31755826
+   },
+   "y2027": {
+    "saude": 4501888,
+    "educacao": 25302478,
+    "cultura": 0,
+    "acao_social": 2655514,
+    "total": 32459880
+   }
+  },
+  {
+   "key": "vila nova de paiva",
+   "name": "Vila Nova de Paiva",
+   "y2026": {
+    "saude": 146870,
+    "educacao": 1097585,
+    "cultura": 0,
+    "acao_social": 70419,
+    "total": 1314874
+   },
+   "y2027": {
+    "saude": 150841,
+    "educacao": 1127645,
+    "cultura": 0,
+    "acao_social": 72212,
+    "total": 1350698
+   }
+  },
+  {
+   "key": "vila nova de poiares",
+   "name": "Vila Nova de Poiares",
+   "y2026": {
+    "saude": 278393,
+    "educacao": 1007906,
+    "cultura": 0,
+    "acao_social": 195067,
+    "total": 1481366
+   },
+   "y2027": {
+    "saude": 285847,
+    "educacao": 1029659,
+    "cultura": 0,
+    "acao_social": 199805,
+    "total": 1515311
+   }
+  },
+  {
+   "key": "vila pouca de aguiar",
+   "name": "Vila Pouca de Aguiar",
+   "y2026": {
+    "saude": 576602,
+    "educacao": 1335567,
+    "cultura": 0,
+    "acao_social": 166858,
+    "total": 2079027
+   },
+   "y2027": {
+    "saude": 591708,
+    "educacao": 1370513,
+    "cultura": 0,
+    "acao_social": 170869,
+    "total": 2133090
+   }
+  },
+  {
+   "key": "vila real",
+   "name": "Vila Real",
+   "y2026": {
+    "saude": 1654878,
+    "educacao": 5958998,
+    "cultura": 0,
+    "acao_social": 763966,
+    "total": 8377842
+   },
+   "y2027": {
+    "saude": 1697741,
+    "educacao": 6124720,
+    "cultura": 0,
+    "acao_social": 781904,
+    "total": 8604365
+   }
+  },
+  {
+   "key": "vila real de santo antonio",
+   "name": "Vila Real de Santo António",
+   "y2026": {
+    "saude": 407401,
+    "educacao": 3113379,
+    "cultura": 0,
+    "acao_social": 223471,
+    "total": 3744251
+   },
+   "y2027": {
+    "saude": 417721,
+    "educacao": 3188936,
+    "cultura": 0,
+    "acao_social": 228784,
+    "total": 3835441
+   }
+  },
+  {
+   "key": "vila velha de rodao",
+   "name": "Vila Velha de Ródão",
+   "y2026": {
+    "saude": 0,
+    "educacao": 706144,
+    "cultura": 0,
+    "acao_social": 49681,
+    "total": 755825
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 724869,
+    "cultura": 0,
+    "acao_social": 50997,
+    "total": 775866
+   }
+  },
+  {
+   "key": "vila verde",
+   "name": "Vila Verde",
+   "y2026": {
+    "saude": 783914,
+    "educacao": 5571473,
+    "cultura": 0,
+    "acao_social": 429349,
+    "total": 6784736
+   },
+   "y2027": {
+    "saude": 805138,
+    "educacao": 5769089,
+    "cultura": 0,
+    "acao_social": 440114,
+    "total": 7014341
+   }
+  },
+  {
+   "key": "vila vicosa",
+   "name": "Vila Viçosa",
+   "y2026": {
+    "saude": 250110,
+    "educacao": 1356383,
+    "cultura": 0,
+    "acao_social": 154280,
+    "total": 1760773
+   },
+   "y2027": {
+    "saude": 256826,
+    "educacao": 1392068,
+    "cultura": 0,
+    "acao_social": 158002,
+    "total": 1806896
+   }
+  },
+  {
+   "key": "vimioso",
+   "name": "Vimioso",
+   "y2026": {
+    "saude": 0,
+    "educacao": 921471,
+    "cultura": 3902,
+    "acao_social": 150328,
+    "total": 1075701
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 946342,
+    "cultura": 3992,
+    "acao_social": 154035,
+    "total": 1104369
+   }
+  },
+  {
+   "key": "vinhais",
+   "name": "Vinhais",
+   "y2026": {
+    "saude": 0,
+    "educacao": 1149579,
+    "cultura": 0,
+    "acao_social": 262730,
+    "total": 1412309
+   },
+   "y2027": {
+    "saude": 0,
+    "educacao": 1159360,
+    "cultura": 0,
+    "acao_social": 269184,
+    "total": 1428544
+   }
+  },
+  {
+   "key": "viseu",
+   "name": "Viseu",
+   "y2026": {
+    "saude": 1163108,
+    "educacao": 10964292,
+    "cultura": 0,
+    "acao_social": 973950,
+    "total": 13101350
+   },
+   "y2027": {
+    "saude": 1192878,
+    "educacao": 11152587,
+    "cultura": 0,
+    "acao_social": 997828,
+    "total": 13343293
+   }
+  },
+  {
+   "key": "vizela",
+   "name": "Vizela",
+   "y2026": {
+    "saude": 466690,
+    "educacao": 3023533,
+    "cultura": 0,
+    "acao_social": 170196,
+    "total": 3660419
+   },
+   "y2027": {
+    "saude": 478690,
+    "educacao": 3098935,
+    "cultura": 0,
+    "acao_social": 174284,
+    "total": 3751909
+   }
+  },
+  {
+   "key": "vouzela",
+   "name": "Vouzela",
+   "y2026": {
+    "saude": 308293,
+    "educacao": 1776382,
+    "cultura": 0,
+    "acao_social": 151352,
+    "total": 2236027
+   },
+   "y2027": {
+    "saude": 316315,
+    "educacao": 1821617,
+    "cultura": 0,
+    "acao_social": 155108,
+    "total": 2293040
+   }
+  }
+ ]
+}

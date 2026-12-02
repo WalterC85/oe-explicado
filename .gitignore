@@ -1,0 +1,19 @@
+# Dependencies and build output (recreated by npm install / npm run build)
+node_modules/
+app/dist/
+
+# Copy of sources/*.pdf, recreated by scripts/build_app_data.py
+app/public/fontes/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local / OS / editor
+.DS_Store
+*.local
+.env*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+

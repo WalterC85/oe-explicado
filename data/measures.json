@@ -1,0 +1,1774 @@
+{
+  "note": "Hand-curated measures (Portuguese). 'entries' hold what each year's document says. stage: lei = final law, proposta = Government proposal, imprensa = press reports only. 'art' = article number in that year's document. 'interpretacao' is interpretation, never evidence. Sources: the two PDFs and data/key_figures.json; press-only items come from the outlets in fontes_imprensa.",
+  "measures": [
+    {
+      "id": "irs-escaloes",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [
+        "trabalhadores",
+        "pensionistas"
+      ],
+      "title": "Escalões de IRS atualizados",
+      "summary": "Os limites de rendimento de cada escalão de IRS sobem, para que um aumento salarial igual à inflação não faça pagar mais imposto.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 71,
+          "text": "1.º escalão até 8 342 €. O último escalão começa acima de 86 634 €."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 60,
+          "text": "Limites sobem 3,88%: 1.º escalão até 8 666 €; último escalão acima de 89 995 €."
+        },
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Segundo a imprensa, o Parlamento não alterou estes limites."
+        }
+      ]
+    },
+    {
+      "id": "irs-taxas",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [
+        "trabalhadores",
+        "pensionistas"
+      ],
+      "title": "Taxas de IRS dos escalões 2 a 5",
+      "summary": "As taxas de 2027 são 0,5 pontos percentuais mais baixas do que as impressas na lei de 2026.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 71,
+          "text": "Escalões 2 a 5: 15,7% / 21,2% / 24,1% / 31,1%."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 60,
+          "text": "Escalões 2 a 5: 15,2% / 20,7% / 23,6% / 30,6%."
+        }
+      ],
+      "cuidado": "Segundo a imprensa, esta descida veio de uma lei separada aprovada em 2026, e não do Orçamento de 2027. Não é uma descida nova em 2027."
+    },
+    {
+      "id": "irs-minimo-existencia",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [
+        "trabalhadores",
+        "pensionistas"
+      ],
+      "title": "Rendimento isento de IRS (mínimo de existência)",
+      "summary": "Quem ganha até este valor por ano não paga IRS.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 71,
+          "text": "12 880 € por ano."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 60,
+          "text": "13 580 € por ano."
+        },
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Segundo a imprensa, o Parlamento não alterou este valor."
+        }
+      ]
+    },
+    {
+      "id": "irs-premios",
+      "macro": "impostos",
+      "sub": "salarios_empresas",
+      "profiles": [
+        "trabalhadores",
+        "empresas"
+      ],
+      "title": "Prémios de produtividade sem IRS",
+      "summary": "Prémios pagos pela empresa ficam isentos de IRS até 6% do salário anual, se a empresa aumentar os salários acima de um mínimo.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 96,
+          "text": "Isenção até 6% do salário anual, se a empresa aumentar salários em pelo menos 4,6% (art. 73 e 96)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 78,
+          "text": "Mesmo limite de 6%, com aumento salarial mínimo de 4,5% (art. 61 e 78). O regime termina a 31 dez. 2027 (art. 138)."
+        }
+      ]
+    },
+    {
+      "id": "irs-bombeiros",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [],
+      "title": "Compensações dos bombeiros voluntários sem IRS",
+      "summary": "Os valores pagos aos bombeiros voluntários ficam isentos de IRS.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 71,
+          "text": "Ficam isentas de IRS as compensações por voluntariado no combate a incêndios florestais e, quando pagas pelas associações de bombeiros, até 6 vezes o IAS por bombeiro e por ano."
+        }
+      ]
+    },
+    {
+      "id": "irc-teletrabalho",
+      "macro": "impostos",
+      "sub": "salarios_empresas",
+      "profiles": [
+        "empresas"
+      ],
+      "title": "Custos de teletrabalho dedutíveis para empresas",
+      "summary": "As empresas podem deduzir ao lucro tributável 110% do que pagam aos trabalhadores pelos custos do teletrabalho.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 72,
+          "text": "Dedução de 110% em IRC."
+        }
+      ]
+    },
+    {
+      "id": "irs-habitacao-trabalhadores",
+      "macro": "habitacao",
+      "sub": "arrendamento",
+      "profiles": [
+        "trabalhadores",
+        "empresas"
+      ],
+      "title": "Casa dada pelo empregador sem IRS nem contribuições",
+      "summary": "Quando a empresa disponibiliza habitação ao trabalhador, esse benefício fica isento de IRS e de contribuições para a Segurança Social.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 70,
+          "text": "Em 2027, a casa fornecida pelo empregador fica isenta de IRS e de contribuições até ao limite de renda do Programa de Apoio ao Arrendamento. A empresa pode amortizar estes imóveis ao dobro do ritmo normal."
+        }
+      ]
+    },
+    {
+      "id": "irs-cinema",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [
+        "trabalhadores",
+        "pensionistas"
+      ],
+      "title": "Bilhetes de cinema dedutíveis no IRS",
+      "summary": "Os bilhetes de cinema passam a contar como despesas de cultura dedutíveis no IRS.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Os bilhetes de cinema passam a contar como despesa de cultura dedutível no IRS."
+        }
+      ]
+    },
+    {
+      "id": "irs-recibos-verdes",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [
+        "trabalhadores"
+      ],
+      "title": "Retenção na fonte ajustável para recibos verdes",
+      "summary": "Trabalhadores independentes podem ajustar durante o ano a retenção na fonte ao rendimento que realmente recebem.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "A retenção na fonte dos trabalhadores independentes pode ser ajustada ao rendimento real durante o ano."
+        }
+      ]
+    },
+    {
+      "id": "irs-regressar",
+      "macro": "impostos",
+      "sub": "irs",
+      "profiles": [
+        "pensionistas"
+      ],
+      "title": "Programa Regressar alargado a pensionistas emigrantes",
+      "summary": "O regime fiscal do Programa Regressar passa a abranger emigrantes pensionistas que voltem a residir em Portugal entre 2027 e 2032.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "O regime passa a abranger emigrantes pensionistas que voltem a residir em Portugal entre 2027 e 2032."
+        }
+      ]
+    },
+    {
+      "id": "iva-cabaz",
+      "macro": "impostos",
+      "sub": "iva",
+      "profiles": [
+        "todos"
+      ],
+      "title": "IVA zero num cabaz de alimentos essenciais",
+      "summary": "Um conjunto de alimentos essenciais, definido pelo Governo, fica com IVA a 0% durante três meses, com possibilidade de prolongamento.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "IVA a 0% de 1 jan. a 31 mar. 2027, prorrogável por períodos de 3 meses."
+        }
+      ]
+    },
+    {
+      "id": "iva-amas",
+      "macro": "impostos",
+      "sub": "iva",
+      "profiles": [
+        "familias"
+      ],
+      "title": "IVA mais baixo para amas",
+      "summary": "O IVA nos serviços de amas desce da taxa normal para a taxa reduzida.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "De 23% para 6%."
+        }
+      ]
+    },
+    {
+      "id": "iva-deficiencia",
+      "macro": "impostos",
+      "sub": "iva",
+      "profiles": [
+        "deficiencia"
+      ],
+      "title": "Sem IVA em veículos e cadeiras de rodas para pessoas com deficiência",
+      "summary": "Veículos e cadeiras de rodas comprados por pessoas com deficiência, IPSS e associações desportivas ficam isentos de IVA.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 75,
+          "text": "Isentos de IVA: triciclos, cadeiras de rodas (com ou sem motor) e automóveis para uso próprio de pessoas com deficiência, IPSS, associações desportivas sem fins lucrativos e associações de pessoas com deficiência."
+        }
+      ]
+    },
+    {
+      "id": "iec-bolsas-nicotina",
+      "macro": "impostos",
+      "sub": "outros_impostos",
+      "profiles": [],
+      "title": "Novo imposto sobre bolsas de nicotina",
+      "summary": "As bolsas de nicotina passam a pagar imposto especial de consumo.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 80,
+          "text": "0,065 € por grama."
+        }
+      ]
+    },
+    {
+      "id": "contribuicao-audiovisual",
+      "macro": "impostos",
+      "sub": "outros_impostos",
+      "profiles": [
+        "todos"
+      ],
+      "title": "Taxa do audiovisual (RTP) sem aumento",
+      "summary": "O valor da contribuição para o audiovisual, cobrada na fatura da eletricidade, não é atualizado.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 88,
+          "text": "Os valores mensais da taxa não são atualizados em 2026."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 71,
+          "text": "Os valores mensais da taxa não são atualizados em 2027."
+        }
+      ]
+    },
+    {
+      "id": "contribuicoes-setoriais",
+      "macro": "impostos",
+      "sub": "outros_impostos",
+      "profiles": [
+        "empresas"
+      ],
+      "title": "Contribuições especiais de bancos, energia e farmacêuticas mantidas",
+      "summary": "Continuam as contribuições extraordinárias pagas pelos bancos, pelo setor energético, pela indústria farmacêutica e pelos fornecedores de dispositivos médicos ao SNS. Mantém-se também o adicional de IUC sobre carros a gasóleo.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 89,
+          "text": "Continuam em vigor as contribuições da banca, da indústria farmacêutica, dos fornecedores de dispositivos médicos e do setor energético, e o adicional de IUC sobre carros a gasóleo (art. 89 a 94). A do setor energético tem regras de cálculo atualizadas (art. 93)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 72,
+          "text": "As mesmas cinco continuam em vigor em 2027 (art. 72 a 76)."
+        }
+      ]
+    },
+    {
+      "id": "isp-isencoes-fosseis",
+      "macro": "ambiente",
+      "sub": "ambiente",
+      "profiles": [
+        "empresas"
+      ],
+      "title": "Fim gradual de isenções fiscais a combustíveis fósseis",
+      "summary": "Os combustíveis fósseis usados para produzir eletricidade perdem parte ou todo o desconto no imposto sobre produtos petrolíferos (ISP).",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 81,
+          "text": "Derivados do petróleo (como o fuelóleo) usados para produzir eletricidade ou calor pagam 100% do ISP e da taxa de carbono; o gás natural usado para o mesmo fim paga 50%."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 64,
+          "text": "Percentagens iguais às de 2026 (100% e 50%). A proposta não dá um passo novo na eliminação."
+        }
+      ]
+    },
+    {
+      "id": "isp-travao",
+      "macro": "transportes",
+      "sub": "combustiveis",
+      "profiles": [
+        "todos"
+      ],
+      "title": "Travão ao imposto sobre os combustíveis (ISP)",
+      "summary": "O limite às taxas do ISP é prolongado, e qualquer aumento passa a precisar de aprovação do Parlamento.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Prolongado até 31 dez. 2027."
+        }
+      ]
+    },
+    {
+      "id": "imt-jovens",
+      "macro": "habitacao",
+      "sub": "compra",
+      "profiles": [
+        "jovens",
+        "casa"
+      ],
+      "title": "Jovens sem IMT na compra da primeira casa",
+      "summary": "Quem tem até 35 anos não paga IMT (imposto sobre a compra de imóveis) na primeira casa própria, até um certo valor.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 83,
+          "text": "Isenção até 330 539 €."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 65,
+          "text": "Isenção até 338 141 €."
+        }
+      ]
+    },
+    {
+      "id": "garantia-jovem-credito",
+      "macro": "habitacao",
+      "sub": "compra",
+      "profiles": [
+        "jovens",
+        "casa"
+      ],
+      "title": "Garantia pública para crédito à habitação de jovens alargada",
+      "summary": "A garantia do Estado no crédito à habitação para jovens passa a abranger também terrenos, autoconstrução e casas modulares.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "A garantia passa a abranger terrenos, autoconstrução e casas modulares."
+        }
+      ]
+    },
+    {
+      "id": "comissao-amortizacao",
+      "macro": "habitacao",
+      "sub": "compra",
+      "profiles": [
+        "casa"
+      ],
+      "title": "Sem comissão por amortizar antecipadamente o crédito à habitação",
+      "summary": "A comissão cobrada pelos bancos quando se paga antecipadamente o crédito à habitação continua suspensa.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Suspensa pelo menos até 31 dez. 2027."
+        }
+      ]
+    },
+    {
+      "id": "garantia-rendas",
+      "macro": "habitacao",
+      "sub": "arrendamento",
+      "profiles": [
+        "casa"
+      ],
+      "title": "Garantia pública de rendas a senhorios com rendas acessíveis",
+      "summary": "O Estado garante o pagamento das rendas a senhorios que arrendem a preços acessíveis.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Garantia pública do pagamento das rendas a senhorios que arrendem a preços acessíveis."
+        }
+      ]
+    },
+    {
+      "id": "irs-renda-moderada",
+      "macro": "habitacao",
+      "sub": "arrendamento",
+      "profiles": [
+        "casa"
+      ],
+      "title": "Taxa de 10% de IRS para senhorios com rendas moderadas",
+      "summary": "A imprensa noticia a revogação desta taxa reduzida (rendas até 2 300 €) para compensar o custo do IVA zero nos alimentos. As notícias são contraditórias.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Revogação noticiada, por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "ihru-financiamento",
+      "macro": "habitacao",
+      "sub": "habitacao_publica",
+      "profiles": [],
+      "title": "Financiamento do IHRU para habitação acessível",
+      "summary": "O Instituto da Habitação e da Reabilitação Urbana pode pedir empréstimos com garantia do Estado para construir e reabilitar habitação acessível.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 65,
+          "text": "Até 1 468 M€, para 2026–2030."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 54,
+          "text": "Até 1 468 M€, para 2027–2030."
+        }
+      ]
+    },
+    {
+      "id": "sem-abrigo",
+      "macro": "protecao_social",
+      "sub": "inclusao",
+      "profiles": [],
+      "title": "Habitação para pessoas em situação de sem-abrigo",
+      "summary": "Reforço de respostas de habitação para pessoas sem-abrigo, incluindo o modelo “Housing First”.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 198,
+          "text": "Em 2026, o Governo financia os protocolos do ISS para projetos de habitação para pessoas sem-abrigo, como o “Housing First”. Sem montante."
+        }
+      ]
+    },
+    {
+      "id": "pensoes-suplemento",
+      "macro": "protecao_social",
+      "sub": "pensoes",
+      "profiles": [
+        "pensionistas"
+      ],
+      "title": "Suplemento extraordinário das pensões",
+      "summary": "Um pagamento extra aos pensionistas, que depende da execução do Orçamento.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 49,
+          "text": "Pago se a execução orçamental o permitir."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "text": "Não consta do texto da proposta."
+        },
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Qualquer bónus pago em 2027 tem de ser convertido num aumento permanente das pensões."
+        }
+      ]
+    },
+    {
+      "id": "combatentes",
+      "macro": "protecao_social",
+      "sub": "combatentes",
+      "profiles": [
+        "pensionistas"
+      ],
+      "title": "Suplementos mais altos para antigos combatentes",
+      "summary": "Os suplementos pagos aos antigos combatentes aumentam para 112,50 €, 150 € ou 225 €, conforme o caso. O aumento é pago metade em 2026 e metade em 2027.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 248,
+          "text": "Primeiros 50% do aumento (art. 248, 251 e 259)."
+        },
+        {
+          "y": 2027,
+          "stage": "lei",
+          "doc": "oe2026",
+          "art": 259,
+          "text": "Restantes 50%, já previstos na lei de 2026."
+        }
+      ]
+    },
+    {
+      "id": "cancro-filhos",
+      "macro": "protecao_social",
+      "sub": "familias",
+      "profiles": [
+        "familias",
+        "trabalhadores"
+      ],
+      "title": "Apoio a pais de crianças com cancro",
+      "summary": "Pais que tomam conta de um filho com cancro recebem 100% da remuneração e apoio às deslocações acima de 100 km.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 253,
+          "text": "Subsídio a 100% (art. 252 e 253)."
+        },
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Os dois pais podem passar a gozar a licença ao mesmo tempo."
+        }
+      ]
+    },
+    {
+      "id": "higiene-menstrual",
+      "macro": "saude",
+      "sub": "prevencao",
+      "profiles": [],
+      "title": "Produtos de higiene menstrual gratuitos",
+      "summary": "A distribuição gratuita de produtos de higiene menstrual continua e é alargada.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 184,
+          "text": "A distribuição gratuita continua (através da DGS) e alarga-se a centros de emergência para sem-abrigo, casas de abrigo para vítimas de violência doméstica, prisões e centros educativos."
+        }
+      ]
+    },
+    {
+      "id": "cuidador-informal",
+      "macro": "protecao_social",
+      "sub": "familias",
+      "profiles": [],
+      "title": "Revisão do Estatuto do Cuidador Informal",
+      "summary": "O Estatuto do Cuidador Informal deve ser revisto no primeiro semestre de 2027.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "O estatuto deve ser revisto no 1.º semestre de 2027."
+        }
+      ]
+    },
+    {
+      "id": "vida-independente",
+      "macro": "protecao_social",
+      "sub": "inclusao",
+      "profiles": [
+        "deficiencia"
+      ],
+      "title": "Apoio à vida independente e barreiras arquitetónicas",
+      "summary": "Compromissos sobre o Modelo de Apoio à Vida Independente e a eliminação de barreiras arquitetónicas.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 196,
+          "text": "O apoio à vida independente deixa de ser piloto, com assistência pessoal paga pelo Estado (art. 196). Eliminação de barreiras arquitetónicas e sinalização tátil em estações e paragens (art. 195). Sem montantes."
+        }
+      ]
+    },
+    {
+      "id": "estudantes-centro-saude",
+      "macro": "saude",
+      "sub": "acesso",
+      "profiles": [
+        "estudantes"
+      ],
+      "title": "Centro de saúde para estudantes deslocados",
+      "summary": "Estudantes deslocados podem ter acesso provisório a um centro de saúde perto do local onde estudam.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 170,
+          "text": "Estudantes deslocados podem ter acesso provisório ao centro de saúde da zona onde estudam."
+        }
+      ]
+    },
+    {
+      "id": "saude-mental",
+      "macro": "saude",
+      "sub": "saude_mental",
+      "profiles": [],
+      "title": "Mais equipas comunitárias de saúde mental",
+      "summary": "Alargamento das equipas que acompanham pessoas com doença mental na comunidade, fora do hospital.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 32,
+          "text": "Em 2026, o Governo garante o funcionamento e o alargamento destas equipas. Sem montante."
+        }
+      ]
+    },
+    {
+      "id": "rastreio-mama",
+      "macro": "saude",
+      "sub": "prevencao",
+      "profiles": [],
+      "title": "Rastreio do cancro da mama",
+      "summary": "Compromisso de reforçar o rastreio do cancro da mama.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 181,
+          "text": "Reforço das campanhas de rastreio e avaliação do alargamento dos testes de biomarcadores. Sem montante."
+        }
+      ]
+    },
+    {
+      "id": "genericos",
+      "macro": "saude",
+      "sub": "prevencao",
+      "profiles": [],
+      "title": "Mais medicamentos genéricos",
+      "summary": "Objetivo de aumentar a quota de mercado dos medicamentos genéricos.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 179,
+          "text": "Meta de 55%."
+        }
+      ]
+    },
+    {
+      "id": "sns-estrangeiros",
+      "macro": "saude",
+      "sub": "gestao_sns",
+      "profiles": [],
+      "title": "Cobrança a estrangeiros não residentes sem cobertura",
+      "summary": "O SNS deve cobrar os custos de cuidados prestados a estrangeiros não residentes que não tenham cobertura.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 187,
+          "text": "As unidades de saúde (ULS) recebem os meios técnicos e financeiros para cobrar efetivamente estes custos."
+        }
+      ]
+    },
+    {
+      "id": "sns-ppp",
+      "macro": "saude",
+      "sub": "gestao_sns",
+      "profiles": [],
+      "title": "Mais parcerias público-privadas no SNS",
+      "summary": "Prevê o aumento de parcerias público-privadas na gestão de unidades do SNS.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 169,
+          "text": "O Governo promove novos contratos de PPP na saúde quando tragam mais ganhos em saúde e sejam vantajosos para o interesse público."
+        }
+      ]
+    },
+    {
+      "id": "sns-regras",
+      "macro": "saude",
+      "sub": "gestao_sns",
+      "profiles": [],
+      "title": "Regras de funcionamento e financiamento do SNS",
+      "summary": "Regras técnicas sobre contratos-programa, encargos e receitas do SNS e salários nos hospitais EPE. Não inclui montantes por hospital.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 164,
+          "text": "Regras de contratos-programa, encargos e receitas do SNS (art. 164, 165 e 186). Novos contratos em hospitais EPE não podem pagar acima das carreiras da função pública (art. 30)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 118,
+          "text": "As mesmas regras (art. 118 a 120) e o mesmo limite salarial nos hospitais EPE (art. 22)."
+        }
+      ],
+      "interpretacao": "Em 2027 a proposta não repete os compromissos de saúde que o Parlamento acrescentou em 2026."
+    },
+    {
+      "id": "sns-hospitais",
+      "macro": "saude",
+      "sub": "gestao_sns",
+      "profiles": [],
+      "title": "Obras em hospitais",
+      "summary": "Lista de obras em hospitais que o Governo deve continuar ou iniciar.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 166,
+          "text": "Requalificar os hospitais de Aveiro, Beja, Portalegre e os IPO de Coimbra e Lisboa; construir os hospitais do Seixal, Algarve, Oeste e Barcelos e a maternidade de Coimbra; preparar obras no Alto Minho, Leiria e Tâmega e Sousa. Sem montantes."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "text": "Nenhum artigo equivalente na proposta."
+        }
+      ]
+    },
+    {
+      "id": "propinas",
+      "macro": "educacao",
+      "sub": "ensino_superior",
+      "profiles": [
+        "estudantes"
+      ],
+      "title": "Propinas do ensino superior",
+      "summary": "O valor máximo das propinas nas universidades e politécnicos públicos.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 161,
+          "text": "Congeladas ao nível de 2025/26, em todos os ciclos."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 116,
+          "text": "Propina máxima atualizada com a inflação (licenciatura, CTeSP, mestrado integrado)."
+        },
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Congeladas de novo para 2027/28 (licenciatura até 697 €)."
+        }
+      ]
+    },
+    {
+      "id": "bolsas-adiantamento",
+      "macro": "educacao",
+      "sub": "ensino_superior",
+      "profiles": [
+        "estudantes"
+      ],
+      "title": "Adiantamento da bolsa e primeiro diploma grátis",
+      "summary": "Bolseiros recebem 30% da bolsa até 30 dias após a matrícula. O primeiro diploma ou certidão passa a ser gratuito.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "30% da bolsa pago até 30 dias após a matrícula; primeiro diploma ou certidão gratuito."
+        }
+      ]
+    },
+    {
+      "id": "complemento-deslocacao",
+      "macro": "educacao",
+      "sub": "ensino_superior",
+      "profiles": [
+        "estudantes"
+      ],
+      "title": "Complemento de deslocação para bolseiros deslocados",
+      "summary": "Estudantes bolseiros que estudam longe de casa recebem um apoio para as viagens.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 159,
+          "text": "40 € por mês, até 400 € por ano."
+        }
+      ]
+    },
+    {
+      "id": "residencias-estudantes",
+      "macro": "educacao",
+      "sub": "ensino_superior",
+      "profiles": [
+        "estudantes"
+      ],
+      "title": "Alojamento para estudantes",
+      "summary": "Regras para usar edifícios públicos como residências de estudantes a preço mais baixo, e compromissos sobre acessibilidade e novas residências.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 157,
+          "text": "Edifícios públicos podem ser usados como residências com regras simplificadas, e o Estado pode abdicar de rendimentos para baixar o preço aos estudantes (art. 157). Adaptação das residências a estudantes com deficiência (art. 158). Conclusão de 5 residências no distrito do Porto (art. 160)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 115,
+          "text": "Repete só a regra do art. 157 de 2026 (edifícios públicos e preços mais baixos). Os compromissos sobre acessibilidade e residências no Porto não constam da proposta."
+        }
+      ]
+    },
+    {
+      "id": "universidades-contratacao",
+      "macro": "educacao",
+      "sub": "ensino_superior",
+      "profiles": [],
+      "title": "Universidades contratam sem parecer prévio, dentro de um limite",
+      "summary": "As universidades e politécnicos públicos podem contratar sem parecer prévio do Governo, dentro de um limite de despesa.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 26,
+          "text": "Podem contratar até 5% da despesa com pessoal de 2025 sem parecer prévio do Governo, desde que essa despesa não suba mais de 3%."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 21,
+          "text": "A mesma regra (5% / 3%), calculada sobre o ano anterior."
+        }
+      ]
+    },
+    {
+      "id": "psicologos-escolas",
+      "macro": "educacao",
+      "sub": "escolas",
+      "profiles": [
+        "familias"
+      ],
+      "title": "Mais psicólogos nas escolas",
+      "summary": "Contratação de psicólogos nas escolas públicas.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 28,
+          "text": "Até 1 psicólogo por 500 alunos."
+        }
+      ]
+    },
+    {
+      "id": "educacao-fisica",
+      "macro": "educacao",
+      "sub": "escolas",
+      "profiles": [
+        "familias"
+      ],
+      "title": "Educação Física no 1.º ciclo",
+      "summary": "Educação Física com professor no 1.º ciclo do ensino básico.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 163,
+          "text": "Em 2026, o Governo garante a disciplina no 1.º ciclo e contrata os professores necessários."
+        }
+      ]
+    },
+    {
+      "id": "estagios-professores",
+      "macro": "educacao",
+      "sub": "escolas",
+      "profiles": [
+        "estudantes"
+      ],
+      "title": "Estágios pagos para futuros professores",
+      "summary": "Os estágios com prática letiva nos mestrados em ensino passam a ser remunerados.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 29,
+          "text": "A partir de 2026/27, estágios pagos com prática letiva supervisionada nos mestrados em ensino."
+        }
+      ]
+    },
+    {
+      "id": "investigadores",
+      "macro": "educacao",
+      "sub": "ciencia",
+      "profiles": [
+        "trabalhadores"
+      ],
+      "title": "Direitos laborais dos investigadores",
+      "summary": "Estudo e reforço dos direitos laborais dos investigadores em formação e de projeto.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 27,
+          "text": "Em 2026, o Governo prepara com a FCT, as universidades e os sindicatos um modelo de contrato de trabalho para investigadores hoje pagos com bolsa."
+        }
+      ]
+    },
+    {
+      "id": "agencia-investigacao",
+      "macro": "educacao",
+      "sub": "ciencia",
+      "profiles": [],
+      "title": "Contrato-programa da agência de investigação e inovação",
+      "summary": "Contrato plurianual de financiamento com a nova Agência para a Investigação e Inovação.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 117,
+          "text": "Contrato-programa para 2027–2031."
+        }
+      ]
+    },
+    {
+      "id": "cheque-livro",
+      "macro": "educacao",
+      "sub": "ciencia",
+      "profiles": [
+        "jovens"
+      ],
+      "title": "Cheque-livro alargado aos e-books",
+      "summary": "O cheque-livro dado a quem faz 18 anos passa a poder ser usado em livros digitais.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 247,
+          "text": "60 € por jovem de 18 anos."
+        }
+      ]
+    },
+    {
+      "id": "suplemento-risco",
+      "macro": "seguranca",
+      "sub": "policias",
+      "profiles": [
+        "forcas"
+      ],
+      "title": "Suplemento de risco e de condição militar",
+      "summary": "A componente fixa do suplemento de serviço e risco das forças de segurança e do suplemento de condição militar é atualizada.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 244,
+          "text": "+2%."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 134,
+          "text": "+2%."
+        }
+      ]
+    },
+    {
+      "id": "gnr-patrulha",
+      "macro": "seguranca",
+      "sub": "policias",
+      "profiles": [
+        "forcas"
+      ],
+      "title": "Suplemento de patrulha da GNR",
+      "summary": "Aumento do suplemento mensal de patrulha de sargentos e guardas da GNR.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 255,
+          "text": "90,03 € (sargentos) e 84,13 € (guardas) por mês."
+        },
+        {
+          "y": 2027,
+          "stage": "lei",
+          "doc": "oe2026",
+          "art": 255,
+          "text": "115,03 € e 109,13 € por mês, já fixados na lei de 2026."
+        }
+      ]
+    },
+    {
+      "id": "bodycams",
+      "macro": "seguranca",
+      "sub": "policias",
+      "profiles": [],
+      "title": "Bodycams e videovigilância nas esquadras",
+      "summary": "Projeto de câmaras corporais e videovigilância em instalações policiais.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 25,
+          "text": "O Governo fixa uma verba para iniciar um projeto-piloto de câmaras corporais e videovigilância nas zonas de detenção e salas de interrogatório da PSP, GNR e PJ. Montante não indicado."
+        }
+      ]
+    },
+    {
+      "id": "policias-condicoes",
+      "macro": "seguranca",
+      "sub": "policias",
+      "profiles": [
+        "forcas"
+      ],
+      "title": "Saúde no trabalho e pagamento de serviços remunerados da PSP",
+      "summary": "Regras de segurança e saúde no trabalho nas forças de segurança e prazo para pagar os serviços remunerados prestados por polícias.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 24,
+          "text": "Pagamento em 60 dias (art. 23 e 24)."
+        }
+      ]
+    },
+    {
+      "id": "reserva-militares",
+      "macro": "seguranca",
+      "sub": "policias",
+      "profiles": [
+        "forcas"
+      ],
+      "title": "Passagem à reserva e pré-aposentação suspensas",
+      "summary": "Limita a passagem à reserva ou à pré-aposentação dos elementos da GNR, PSP, PJ, Polícia Marítima e Guarda Prisional.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 38,
+          "text": "Só é possível passar à reserva ou pré-aposentação por razões de saúde, limite de idade ou de tempo no posto, 36 anos de serviço e 55 de idade, ou alguns outros casos previstos."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 28,
+          "text": "As mesmas regras."
+        }
+      ]
+    },
+    {
+      "id": "lpm-cativacoes",
+      "macro": "seguranca",
+      "sub": "militares",
+      "profiles": [],
+      "title": "Investimento militar fora das cativações",
+      "summary": "As verbas das leis de programação militar ficam fora da reserva de 5% que cada ministério tem de guardar.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 3,
+          "text": "As verbas da Lei de Programação Militar e da lei de infraestruturas militares ficam fora da reserva."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 3,
+          "text": "A mesma exclusão."
+        }
+      ]
+    },
+    {
+      "id": "protecao-civil",
+      "macro": "seguranca",
+      "sub": "protecao_civil",
+      "profiles": [],
+      "title": "Proteção civil e meios aéreos",
+      "summary": "Financiamento de missões de proteção civil e formação de bombeiros, e plano plurianual para comprar meios aéreos.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 151,
+          "text": "Orçamento de referência das associações de bombeiros: 37 084 944 € (art. 151). Plano a 10 anos para comprar meios aéreos, com concurso para pelo menos 2 aeronaves no 1.º semestre de 2026 (art. 152)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 111,
+          "text": "O mesmo orçamento de referência: 37 084 944 €. O plano de meios aéreos não consta da proposta."
+        }
+      ]
+    },
+    {
+      "id": "reserva-ministerios",
+      "macro": "administracao",
+      "sub": "despesa",
+      "profiles": [],
+      "title": "Reserva de 5% em cada ministério",
+      "summary": "Cada ministério tem de guardar 5% do seu orçamento como reserva, que só pode ser gasta com autorização.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 3,
+          "text": "5% por programa."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 3,
+          "text": "5% por programa."
+        }
+      ]
+    },
+    {
+      "id": "aquisicao-servicos",
+      "macro": "administracao",
+      "sub": "despesa",
+      "profiles": [],
+      "title": "Limite aos contratos de serviços externos",
+      "summary": "A despesa do Estado com contratos de aquisição de serviços fica limitada.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 15,
+          "text": "Até ao valor pago em 2025 mais 1,75%."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 15,
+          "text": "Até ao nível de 2026 mais 1,75%."
+        }
+      ]
+    },
+    {
+      "id": "vinculacao-autarquias",
+      "macro": "administracao",
+      "sub": "pessoal",
+      "profiles": [
+        "funcao_publica"
+      ],
+      "title": "Contratados a prazo nas autarquias e na água passam a efetivos",
+      "summary": "Trabalhadores a termo das autarquias e dos serviços de água e saneamento podem ficar com vínculo permanente.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 34,
+          "text": "Contratados a prazo em funções transferidas para as autarquias podem passar a efetivos por concurso (art. 34). Trabalhadores de concessões de água e saneamento que voltaram às câmaras podem passar para o quadro (art. 36)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 24,
+          "text": "As mesmas regras (art. 24 e 26)."
+        }
+      ]
+    },
+    {
+      "id": "contratacao-publica",
+      "macro": "administracao",
+      "sub": "pessoal",
+      "profiles": [],
+      "title": "Controlo das contratações no Estado",
+      "summary": "Regras que limitam a contratação de trabalhadores por organismos públicos e empresas públicas.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 33,
+          "text": "Institutos públicos e empresas públicas só contratam nos termos do decreto-lei de execução orçamental. Contratações fora dessas regras são nulas (art. 33 e 40)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 23,
+          "text": "As mesmas regras (art. 23 e 30)."
+        }
+      ]
+    },
+    {
+      "id": "a25",
+      "macro": "transportes",
+      "sub": "portagens",
+      "profiles": [],
+      "title": "A25 sem portagens",
+      "summary": "A autoestrada A25 deixa de ter portagens em toda a extensão.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 258,
+          "text": "Sem portagens em toda a extensão da A25."
+        }
+      ]
+    },
+    {
+      "id": "portagens-a6-a2",
+      "macro": "transportes",
+      "sub": "portagens",
+      "profiles": [],
+      "title": "Isenções de portagens para residentes na A6 e A2",
+      "summary": "Residentes ficam isentos de portagens em troços da A6 e da A2.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 203,
+          "text": "Isenção para residentes e empresas do Alto Alentejo e Alentejo Central (A6, até Caia) e do Baixo Alentejo e Alentejo Litoral (A2, até Almodôvar)."
+        }
+      ]
+    },
+    {
+      "id": "portagens-pesados",
+      "macro": "transportes",
+      "sub": "portagens",
+      "profiles": [],
+      "title": "Portagens de pesados suspensas na A41, A19 e A8",
+      "summary": "A cobrança de portagens a veículos pesados é suspensa na A41 e em troços da A19 e da A8.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 204,
+          "text": "Os pesados deixam de pagar na A41 e na A19/A8 (zona de Leiria) até ficarem concluídos estudos sobre o trânsito no Porto e sobre o Mosteiro da Batalha."
+        }
+      ]
+    },
+    {
+      "id": "transportes-gratuitos",
+      "macro": "transportes",
+      "sub": "transportes_publicos",
+      "profiles": [],
+      "title": "Transporte gratuito para quem já tinha esse direito",
+      "summary": "Mantém os direitos de transporte público gratuito que já existiam. Não é um passe gratuito geral.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 200,
+          "text": "Mantêm-se os direitos a transporte gratuito que já existiam em lei ou em acordos coletivos de trabalho. Não cria direitos novos."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 122,
+          "text": "A mesma regra."
+        }
+      ]
+    },
+    {
+      "id": "ferrovia",
+      "macro": "transportes",
+      "sub": "obras",
+      "profiles": [],
+      "title": "Compromissos ferroviários e Metro do Porto",
+      "summary": "Linha do Oeste, reabertura da linha do Douro até Barca d'Alva, comboios noturnos para Espanha, terceira travessia do Tejo e plano do Metro do Porto.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 214,
+          "text": "Metro do Porto: linhas Rubi, Rosa, Maia II, São Mamede e outras (art. 210). Eletrificação da linha do Oeste (211). Reabrir a linha do Douro até Barca d'Alva (212). Negociar os comboios noturnos Lusitânia e Sud-Expresso (213). Terceira travessia do Tejo Barreiro–Lisboa (214). Sem montantes."
+        }
+      ]
+    },
+    {
+      "id": "estradas",
+      "macro": "transportes",
+      "sub": "obras",
+      "profiles": [],
+      "title": "Compromissos de estradas (IC e IP)",
+      "summary": "Construção ou requalificação do IC31, IC1, IC35, IP3 e IC6.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 205,
+          "text": "Iniciar o IC31 (Alcains–Monfortinho), requalificar o IC1 Palma–Alcácer do Sal, concurso do IC35 até à A25, IP3 Santa Comba Dão–Coimbra sem portagens e concurso do IC6 Tábua–Folhadosa (art. 205 a 209). Sem montantes."
+        }
+      ]
+    },
+    {
+      "id": "portos-dragagens",
+      "macro": "transportes",
+      "sub": "obras",
+      "profiles": [],
+      "title": "Dragagens nos portos do Norte e do Algarve",
+      "summary": "Dragagens nos portos do Norte e de manutenção nos portos de pesca do Algarve.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 229,
+          "text": "Dragagens em Vila Praia de Âncora, Castelo de Neiva, Póvoa de Varzim, Vila do Conde e Angeiras (art. 229). Até 2,3 M€ para dragagens nos portos de pesca do Algarve (art. 230)."
+        }
+      ]
+    },
+    {
+      "id": "taxas-ambientais",
+      "macro": "ambiente",
+      "sub": "ambiente",
+      "profiles": [],
+      "title": "Taxas ambientais atualizadas",
+      "summary": "As taxas ambientais cobradas pelo Estado sobem.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 218,
+          "text": "+4%."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 126,
+          "text": "+4%."
+        }
+      ]
+    },
+    {
+      "id": "obsolescencia",
+      "macro": "ambiente",
+      "sub": "ambiente",
+      "profiles": [],
+      "title": "Combate à obsolescência programada e redução de resíduos",
+      "summary": "Programa contra a obsolescência programada de eletrodomésticos e incentivo à redução de resíduos urbanos.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 220,
+          "text": "Programa contra a obsolescência, pago pelo Fundo Ambiental, com relatório até ao fim de 2026 (art. 220). Incentivo aos municípios que reduzam pelo menos 5% os resíduos indiferenciados por habitante (art. 223)."
+        }
+      ]
+    },
+    {
+      "id": "gasoleo-agricola",
+      "macro": "ambiente",
+      "sub": "agricultura",
+      "profiles": [
+        "agricultores"
+      ],
+      "title": "Apoio ao gasóleo de pequenos agricultores e pescadores",
+      "summary": "Pequenos agricultores, aquicultores e pescadores recebem um apoio por litro de gasóleo colorido.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 225,
+          "text": "0,062 € por litro."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 127,
+          "text": "0,062 € por litro."
+        }
+      ]
+    },
+    {
+      "id": "regadio",
+      "macro": "ambiente",
+      "sub": "agricultura",
+      "profiles": [],
+      "title": "Obras de regadio",
+      "summary": "Circuito hidráulico da Vidigueira, expansão do Alqueva (São Bento) e do regadio da Cova da Beira.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 226,
+          "text": "Início das obras do circuito hidráulico da Vidigueira; expansão do bloco de rega de São Bento (Alqueva, Serpa); obras no regadio da Cova da Beira (art. 226 a 228). Sem montantes."
+        }
+      ]
+    },
+    {
+      "id": "bem-estar-animal",
+      "macro": "ambiente",
+      "sub": "animais",
+      "profiles": [],
+      "title": "Centros de recolha e esterilização de animais",
+      "summary": "Verba para centros de recolha oficial de animais, esterilização e bem-estar animal.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 125,
+          "text": "14,6 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 104,
+          "text": "14,6 M€."
+        }
+      ]
+    },
+    {
+      "id": "fef",
+      "macro": "autarquias",
+      "sub": "municipios",
+      "profiles": [],
+      "title": "Transferências gerais para os municípios (FEF)",
+      "summary": "O Fundo de Equilíbrio Financeiro é a principal verba que o Estado transfere para as câmaras municipais, sem destino fixo.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 100,
+          "text": "3 228 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 80,
+          "text": "3 466 M€."
+        }
+      ]
+    },
+    {
+      "id": "fsm",
+      "macro": "autarquias",
+      "sub": "municipios",
+      "profiles": [],
+      "title": "Fundo Social Municipal",
+      "summary": "Verba para os municípios pagarem despesas sociais, sobretudo em educação, saúde e ação social.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 100,
+          "text": "296 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 80,
+          "text": "326 M€."
+        }
+      ]
+    },
+    {
+      "id": "descentralizacao",
+      "macro": "autarquias",
+      "sub": "municipios",
+      "profiles": [],
+      "title": "Fundo de Financiamento da Descentralização",
+      "summary": "Dinheiro para os municípios exercerem competências que passaram do Estado central para as câmaras (escolas, saúde, ação social).",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 110,
+          "text": "1 455 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 89,
+          "text": "1 496 M€."
+        }
+      ]
+    },
+    {
+      "id": "freguesias",
+      "macro": "autarquias",
+      "sub": "freguesias",
+      "profiles": [],
+      "title": "Transferências para as freguesias",
+      "summary": "Verba geral que o Estado transfere para as juntas de freguesia.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 100,
+          "text": "407 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 80,
+          "text": "440 M€."
+        }
+      ]
+    },
+    {
+      "id": "regioes-autonomas",
+      "macro": "autarquias",
+      "sub": "regioes",
+      "profiles": [],
+      "title": "Transferências para os Açores e a Madeira",
+      "summary": "Verbas que o Estado transfere para as regiões autónomas.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 128,
+          "text": "Açores 220 M€; Madeira 214 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 107,
+          "text": "Açores 232 M€; Madeira 229 M€."
+        }
+      ]
+    },
+    {
+      "id": "regioes-medidas",
+      "macro": "autarquias",
+      "sub": "regioes",
+      "profiles": [],
+      "title": "Medidas específicas para os Açores e a Madeira",
+      "summary": "Cerca de 20 artigos sobre as regiões: Hospital Central da Madeira, cabos submarinos, transporte aéreo de carga, Base das Lajes, esquadras, tribunais, entre outros.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 133,
+          "text": "Cerca de 20 artigos (art. 131 a 150)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "text": "Nenhum destes artigos é repetido na proposta."
+        }
+      ]
+    },
+    {
+      "id": "custas-judiciais",
+      "macro": "justica",
+      "sub": "tribunais",
+      "profiles": [],
+      "title": "Custas judiciais congeladas",
+      "summary": "O valor das custas processuais não aumenta.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 242,
+          "text": "Continua suspensa a atualização automática; mantém-se o valor das custas de 2025."
+        }
+      ]
+    },
+    {
+      "id": "anticorrupcao",
+      "macro": "justica",
+      "sub": "anticorrupcao",
+      "profiles": [],
+      "title": "Reforço do combate à corrupção",
+      "summary": "Estratégia Nacional Anticorrupção, reforço do combate à corrupção e criminalidade económico-financeira, e prevenção na Administração Pública.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 234,
+          "text": "Adotar a Estratégia Nacional Anticorrupção 2025–2028, incluindo regular o lobbying (art. 233); mais cooperação entre inspeções e polícias (art. 234); formação anticorrupção obrigatória para funcionários públicos (art. 235)."
+        }
+      ]
+    },
+    {
+      "id": "tribunal-constitucional",
+      "macro": "justica",
+      "sub": "anticorrupcao",
+      "profiles": [],
+      "title": "Mais verba para o Tribunal Constitucional e a Entidade das Contas",
+      "summary": "Reforço do orçamento do Tribunal Constitucional e das entidades que fiscalizam o financiamento dos partidos.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 232,
+          "text": "1,6 M€."
+        }
+      ]
+    },
+    {
+      "id": "atestados-residencia",
+      "macro": "justica",
+      "sub": "dados",
+      "profiles": [],
+      "title": "Regras dos atestados de residência",
+      "summary": "Alterações às regras de emissão de atestados de residência pelas juntas de freguesia.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 243,
+          "text": "Revisão das regras dos atestados de residência para estrangeiros, com um limite de atestados por imóvel e mais exigência de prova de residência efetiva."
+        }
+      ]
+    },
+    {
+      "id": "interconexao-dados",
+      "macro": "justica",
+      "sub": "dados",
+      "profiles": [],
+      "title": "Partilha de dados entre justiça, finanças e Segurança Social",
+      "summary": "Regras para cruzar dados entre serviços públicos.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 239,
+          "text": "A Segurança Social pode pedir às Finanças e aos Registos dados de rendimentos, família e bens para atribuir prestações e combater a fraude (art. 239); outras partilhas de dados (art. 238)."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 131,
+          "text": "O mesmo sistema, alargado à CGA, ao Banco de Portugal e ao Regime Público de Capitalização (art. 131)."
+        }
+      ]
+    },
+    {
+      "id": "divida",
+      "macro": "financas",
+      "sub": "divida",
+      "profiles": [],
+      "title": "Limite ao aumento da dívida do Estado",
+      "summary": "Quanto o Estado pode aumentar, no máximo e em termos líquidos, a sua dívida direta durante o ano.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 64,
+          "text": "Até 20 000 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 53,
+          "text": "Até 22 000 M€."
+        }
+      ]
+    },
+    {
+      "id": "iva-seguranca-social",
+      "macro": "financas",
+      "sub": "seguranca_social",
+      "profiles": [],
+      "title": "Parte do IVA transferida para a Segurança Social",
+      "summary": "Uma parte da receita do IVA é entregue à Segurança Social para ajudar a pagar as suas despesas.",
+      "entries": [
+        {
+          "y": 2026,
+          "stage": "lei",
+          "art": 56,
+          "text": "1 193 M€."
+        },
+        {
+          "y": 2027,
+          "stage": "proposta",
+          "art": 45,
+          "text": "1 252 M€."
+        }
+      ]
+    },
+    {
+      "id": "saldo",
+      "macro": "financas",
+      "sub": "saldo",
+      "profiles": [],
+      "title": "Saldo orçamental previsto para 2027",
+      "summary": "Diferença entre receitas e despesas do Estado, em percentagem do PIB.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "O ministro das Finanças reviu a previsão de um excedente de 0,1% para um défice de 0,2% do PIB, atribuindo cerca de 800 M€ às alterações da oposição. Os partidos autores das alterações contestam esse valor."
+        }
+      ]
+    },
+    {
+      "id": "ativos-financeiros",
+      "macro": "financas",
+      "sub": "saldo",
+      "profiles": [],
+      "title": "Limites ao uso de saldos de ativos financeiros",
+      "summary": "O Parlamento limitou o acesso do Governo aos saldos de ativos financeiros.",
+      "entries": [
+        {
+          "y": 2027,
+          "stage": "imprensa",
+          "text": "Limites ao acesso do Governo aos saldos de ativos financeiros. Detalhes por confirmar no texto final."
+        }
+      ]
+    }
+  ],
+  "fora_do_orcamento": [
+    {
+      "title": "Salário mínimo nacional",
+      "text": "Fixado por decreto-lei do Governo, não pela lei do Orçamento."
+    },
+    {
+      "title": "Atualização anual das pensões",
+      "text": "Segue uma fórmula automática definida noutra lei. Previsão noticiada para 2027: +3,3% até 2 IAS e +2,79% entre 2 e 6 IAS."
+    },
+    {
+      "title": "Salários da função pública",
+      "text": "Os aumentos resultam de acordos com os sindicatos. Salário mínimo no Estado em 2027: cerca de 995 € (imprensa)."
+    },
+    {
+      "title": "Descida das taxas de IRS de 2026",
+      "text": "Aprovada por uma lei separada em 2026. Explica a diferença de 0,5 pontos nas taxas entre a lei de 2026 e a proposta de 2027."
+    },
+    {
+      "title": "Despesa por ministério",
+      "text": "Os totais de despesa por área estão nos mapas e no relatório do Orçamento, que este site ainda não usa."
+    }
+  ],
+  "fontes_imprensa": [
+    "https://24noticias.sapo.pt/atualidade/artigos/oe2027-aprovado",
+    "https://www.rtp.pt/noticias/politica/proposta-de-orcamento-do-estado-para-2027-aprovada-em-votacao-final-global_e1781227",
+    "https://oregioes.pt/oe2027-aprovado-com-iva-zero-nos-alimentos-aumento-permanente-nas-pensoes-e-alteracoes-no-irs-veja-aqui-o-que-altera/",
+    "https://contaspoupanca.pt/dicas/2026-11-24-orcamento-do-estado-2027-as-mudancas-que-vao-mexer-na-sua-carteira-a-partir-de-janeiro-2871034b",
+    "https://postal.pt/nacional/do-supermercado-a-reforma-o-que-muda-na-sua-carteira-com-o-orcamento-do-estado-para-2027/",
+    "https://www.forbespt.com/oe2027-votacao-final-global-confirma-aprovacao-bruxelas-alerta-para-aumento-da-despesa-acima-do-recomendado/"
+  ]
+}

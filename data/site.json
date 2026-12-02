@@ -1,0 +1,35 @@
+{
+  "note": "Site-wide texts and settings (Portuguese). lastUpdated: ISO date of the last content check, shown in the footer and the OE2027 status note. allowIndexing: false adds a robots noindex meta tag to the page (GitHub Pages cannot send headers, so the PDFs are not covered); set true at the public launch. siteUrl: public address of the site (GitHub Pages); needed for an absolute preview-image URL and the canonical link.",
+  "lastUpdated": "2026-12-02",
+  "allowIndexing": false,
+  "siteUrl": "https://walterc85.github.io/oe-explicado/",
+  "title": "Orçamento do Estado explicado",
+  "description": "O Orçamento do Estado de 2026 e a proposta de 2027 em linguagem simples: medidas por área, o que muda para cada grupo e ligação ao artigo da lei.",
+  "naoOficial": "Site independente e não oficial. Não pertence ao Governo, à Assembleia da República nem à Autoridade Tributária. Em caso de dúvida, vale o texto publicado em Diário da República.",
+  "metodologia": [
+    {
+      "title": "Fontes",
+      "text": "Para 2026, a Lei n.º 73-A/2025, publicada em Diário da República. Para 2027, a Proposta de Lei n.º 110/XVII do Governo. As alterações aprovadas pelo Parlamento em 2027 vêm de notícias, até à publicação do texto final."
+    },
+    {
+      "title": "Como foram escritas as medidas",
+      "text": "Cada medida foi resumida à mão, em linguagem simples, a partir do artigo da lei ou da proposta. Cada entrada indica o artigo e liga à página do PDF oficial, para que se possa confirmar o texto original."
+    },
+    {
+      "title": "Fase de cada medida",
+      "text": "“Lei final” está no texto publicado. “Proposta” está na proposta do Governo e pode ter sido alterada. “Só imprensa” foi noticiado como aprovado no Parlamento, mas ainda não há texto oficial. Quando a lei de 2027 for publicada, estas entradas passam a ter artigo."
+    },
+    {
+      "title": "Áreas e “Para quem”",
+      "text": "A divisão por áreas é editorial. Um grupo (por exemplo, pensionistas) só é indicado quando a lei o nomeia ou quando a medida muda diretamente o seu dinheiro, impostos ou direitos. Medidas que mudam preços ou taxas para toda a gente aparecem como “Todos”. Medidas ligadas a um local (portagens, obras) e efeitos indiretos não têm grupo. Na dúvida, a medida fica sem grupo."
+    },
+    {
+      "title": "Números e gráficos",
+      "text": "Os valores dos gráficos e do mapa foram copiados dos artigos e anexos indicados e confirmados nos PDFs. O mapa usa as tabelas do Fundo de Financiamento da Descentralização e só inclui Portugal continental. Os gráficos não classificam variações como boas ou más."
+    },
+    {
+      "title": "Limites",
+      "text": "Nem todas as medidas estão aqui: foram escolhidas as que mudam algo para as pessoas ou as contas públicas. Algumas decisões importantes não estão na lei do Orçamento (ver “O que não está no Orçamento”). A despesa por ministério não está incluída. Os resumos descrevem as medidas e não as avaliam."
+    }
+  ]
+}

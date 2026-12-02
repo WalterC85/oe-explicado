@@ -1,0 +1,300 @@
+{
+  "note": "Macro areas and sub-areas used by the app. Labels in Portuguese (pt); add 'en' later.",
+  "macros": [
+    {
+      "id": "impostos",
+      "pt": "Impostos e rendimentos",
+      "subs": [
+        {
+          "id": "irs",
+          "pt": "IRS"
+        },
+        {
+          "id": "iva",
+          "pt": "IVA"
+        },
+        {
+          "id": "outros_impostos",
+          "pt": "Outros impostos e contribuições"
+        },
+        {
+          "id": "salarios_empresas",
+          "pt": "Salários e empresas"
+        }
+      ]
+    },
+    {
+      "id": "habitacao",
+      "pt": "Habitação",
+      "subs": [
+        {
+          "id": "compra",
+          "pt": "Compra de casa"
+        },
+        {
+          "id": "arrendamento",
+          "pt": "Arrendamento"
+        },
+        {
+          "id": "habitacao_publica",
+          "pt": "Habitação pública"
+        }
+      ]
+    },
+    {
+      "id": "protecao_social",
+      "pt": "Pensões e apoios sociais",
+      "subs": [
+        {
+          "id": "pensoes",
+          "pt": "Pensões"
+        },
+        {
+          "id": "familias",
+          "pt": "Famílias e cuidadores"
+        },
+        {
+          "id": "combatentes",
+          "pt": "Antigos combatentes"
+        },
+        {
+          "id": "inclusao",
+          "pt": "Pobreza e inclusão"
+        }
+      ]
+    },
+    {
+      "id": "saude",
+      "pt": "Saúde",
+      "subs": [
+        {
+          "id": "acesso",
+          "pt": "Acesso a cuidados"
+        },
+        {
+          "id": "saude_mental",
+          "pt": "Saúde mental"
+        },
+        {
+          "id": "prevencao",
+          "pt": "Prevenção e medicamentos"
+        },
+        {
+          "id": "gestao_sns",
+          "pt": "Gestão do SNS"
+        }
+      ]
+    },
+    {
+      "id": "educacao",
+      "pt": "Educação e ciência",
+      "subs": [
+        {
+          "id": "ensino_superior",
+          "pt": "Ensino superior"
+        },
+        {
+          "id": "escolas",
+          "pt": "Escolas"
+        },
+        {
+          "id": "ciencia",
+          "pt": "Ciência e cultura"
+        }
+      ]
+    },
+    {
+      "id": "seguranca",
+      "pt": "Segurança e defesa",
+      "subs": [
+        {
+          "id": "policias",
+          "pt": "Forças de segurança"
+        },
+        {
+          "id": "militares",
+          "pt": "Forças Armadas"
+        },
+        {
+          "id": "protecao_civil",
+          "pt": "Proteção civil"
+        }
+      ]
+    },
+    {
+      "id": "administracao",
+      "pt": "Administração pública",
+      "subs": [
+        {
+          "id": "pessoal",
+          "pt": "Trabalhadores do Estado"
+        },
+        {
+          "id": "despesa",
+          "pt": "Controlo da despesa"
+        }
+      ]
+    },
+    {
+      "id": "transportes",
+      "pt": "Transportes e infraestruturas",
+      "subs": [
+        {
+          "id": "portagens",
+          "pt": "Portagens"
+        },
+        {
+          "id": "combustiveis",
+          "pt": "Combustíveis"
+        },
+        {
+          "id": "transportes_publicos",
+          "pt": "Transportes públicos"
+        },
+        {
+          "id": "obras",
+          "pt": "Estradas, ferrovia e portos"
+        }
+      ]
+    },
+    {
+      "id": "ambiente",
+      "pt": "Ambiente e agricultura",
+      "subs": [
+        {
+          "id": "ambiente",
+          "pt": "Ambiente"
+        },
+        {
+          "id": "agricultura",
+          "pt": "Agricultura e pescas"
+        },
+        {
+          "id": "animais",
+          "pt": "Bem-estar animal"
+        }
+      ]
+    },
+    {
+      "id": "autarquias",
+      "pt": "Autarquias e regiões",
+      "subs": [
+        {
+          "id": "municipios",
+          "pt": "Municípios"
+        },
+        {
+          "id": "freguesias",
+          "pt": "Freguesias"
+        },
+        {
+          "id": "regioes",
+          "pt": "Açores e Madeira"
+        }
+      ]
+    },
+    {
+      "id": "justica",
+      "pt": "Justiça e transparência",
+      "subs": [
+        {
+          "id": "tribunais",
+          "pt": "Tribunais"
+        },
+        {
+          "id": "anticorrupcao",
+          "pt": "Combate à corrupção"
+        },
+        {
+          "id": "dados",
+          "pt": "Dados e registos"
+        }
+      ]
+    },
+    {
+      "id": "financas",
+      "pt": "Finanças públicas",
+      "subs": [
+        {
+          "id": "divida",
+          "pt": "Dívida"
+        },
+        {
+          "id": "seguranca_social",
+          "pt": "Financiamento da Segurança Social"
+        },
+        {
+          "id": "saldo",
+          "pt": "Saldo orçamental"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "todos",
+      "pt": "Toda a população"
+    },
+    {
+      "id": "trabalhadores",
+      "pt": "Trabalhadores"
+    },
+    {
+      "id": "pensionistas",
+      "pt": "Pensionistas"
+    },
+    {
+      "id": "estudantes",
+      "pt": "Estudantes"
+    },
+    {
+      "id": "jovens",
+      "pt": "Jovens (até 35 anos)"
+    },
+    {
+      "id": "familias",
+      "pt": "Famílias com filhos"
+    },
+    {
+      "id": "casa",
+      "pt": "Quem compra ou arrenda casa"
+    },
+    {
+      "id": "empresas",
+      "pt": "Empresas"
+    },
+    {
+      "id": "agricultores",
+      "pt": "Agricultores e pescadores"
+    },
+    {
+      "id": "funcao_publica",
+      "pt": "Trabalhadores do Estado"
+    },
+    {
+      "id": "forcas",
+      "pt": "Polícias e militares"
+    },
+    {
+      "id": "deficiencia",
+      "pt": "Pessoas com deficiência"
+    }
+  ],
+  "stages": [
+    {
+      "id": "lei",
+      "pt": "Lei final",
+      "desc": "Está no texto da lei do Orçamento publicada em Diário da República."
+    },
+    {
+      "id": "proposta",
+      "pt": "Proposta",
+      "desc": "Está na proposta do Governo. Pode ter sido alterada no Parlamento."
+    },
+    {
+      "id": "imprensa",
+      "pt": "Só imprensa",
+      "desc": "Aprovado no Parlamento segundo a imprensa. Ainda não há texto oficial."
+    }
+  ]
+}
